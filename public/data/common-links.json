@@ -101,6 +101,7 @@
     "title": "Billing & support",
     "description": "Pricing, invoices, payments, and support-plan details.",
     "links": [
+      { "label":"30-day Developer support Trial", "url":"https://cloud.mongodb.com/go?l=https%3A%2F%2Fcloud.mongodb.com%2Fv2%23%2Forg%2F%3Corganization%3E%2Fsupport"},
       { "label": "MongoDB pricing", "url": "https://www.mongodb.com/pricing" },
       {
         "label": "Atlas support plans and pricing",
@@ -160,6 +161,10 @@
       {
         "label": "Install mongosh",
         "url": "https://www.mongodb.com/docs/mongodb-shell/install/"
+      },
+      {
+        "label": "Install Compass",
+        "url": "https://www.mongodb.com/try/download/compass"
       },
       {
         "label": "Install Atlas CLI",

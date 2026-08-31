@@ -5,7 +5,7 @@
     "items": [
       {
         "id": "billing-item-1",
-        "title": "Problems to Paid, Extension required",
+        "title": "Suspended, Problems to Paid, Extension required",
         "template": "templates/billing/apm-extrequest.html"
       },
       {
@@ -15,13 +15,8 @@
       },
       {
         "id": "billing-item-3",
-        "title": "Organization suspended",
+        "title": "Suspended: Unable to connect",
         "template": "templates/billing/org-suspended.html"
-      },
-      {
-        "id": "billing-item-4",
-        "title": "Organization Embargoed",
-        "template": "templates/billing/org-embargoed.html"
       }
     ]
   },

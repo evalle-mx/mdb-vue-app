@@ -4,7 +4,8 @@
     "title": "Startup program inquires (+ email Michael Lynn)",
     "tags": ["startup"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-0.html"
   },
   {
     "number": 51,
@@ -19,1882 +20,2151 @@
     "title": "Encryption in Atlas ",
     "tags": ["encryption"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-75.html"
   },
   {
     "number": 87,
     "title": "Billing Unit Price Explained",
     "tags": ["billing"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-87.html"
   },
   {
     "number": 88,
     "title": "Billing Change Payment Details",
     "tags": ["billing"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-88.html"
   },
   {
     "number": 90,
     "title": "Billing GoAtlas10 Coupon",
     "tags": ["billing"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-90.html"
   },
   {
     "number": 91,
     "title": "Billing Estimate Atlas Costs",
     "tags": ["billing"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-91.html"
   },
   {
     "number": 94,
     "title": "Billing Retry a Failed Payment",
     "tags": ["billing"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-94.html"
   },
   {
     "number": 95,
     "title": "Billing Account Suspended Inquiry",
     "tags": ["suspended", "billing"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-95.html"
   },
   {
     "number": 96,
     "title": "Account MFA Issues (google)",
     "tags": ["MFA"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-96.html"
   },
   {
     "number": 97,
     "title": "Account Deletion",
     "tags": ["delete", "account"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-97.html"
   },
   {
     "number": 98,
     "title": "Account Deletion (close)",
     "tags": ["delete", "account"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-98.html"
   },
   {
     "number": 99,
     "title": "Account Password Reset",
     "tags": ["password"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-99.html"
   },
   {
     "number": 100,
     "title": "Temp Response for login issues",
     "tags": ["temp-login"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-100.html"
   },
   {
     "number": 101,
     "title": "Deflection to Community Support",
     "tags": ["deflect", "community"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-101.html"
   },
   {
     "number": 102,
     "title": "Ticket (case) deflection",
     "tags": ["deflect"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-102.html"
   },
   {
     "number": 106,
     "title": "New Subscription Atlas Developer Support",
     "tags": ["support"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-106.html"
   },
   {
     "number": 108,
     "title": "University course discussion forum available",
     "tags": ["community", "University"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-108.html"
   },
   {
     "number": 110,
     "title": "Feature request on UserVoice portal",
     "tags": ["feature"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-110.html"
   },
   {
     "number": 116,
     "title": "Restoring from raw data (.wt) files",
     "tags": ["restore"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-116.html"
   },
   {
     "number": 120,
     "title": "Alert Max Connections",
     "tags": ["connection", "alert"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-120.html"
   },
   {
     "number": 122,
     "title": "Connect Authentication Error",
     "tags": ["connection"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-122.html"
   },
   {
     "number": 124,
     "title": "Connect via Compass",
     "tags": ["connection", "compass"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-124.html"
   },
   {
     "number": 125,
     "title": "Connect via mongooose ",
     "tags": ["mongoose", "driver"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-125.html"
   },
   {
     "number": 126,
     "title": "Connect via Driver",
     "tags": ["connection", "driver"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-126.html"
   },
   {
     "number": 127,
     "title": "Connect- Robo3t (formerly robomongo) - studio3t",
     "tags": ["studio3t", "connection"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-127.html"
   },
   {
     "number": 131,
     "title": "General Existing Connections",
     "tags": ["connection"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-131.html"
   },
   {
     "number": 135,
     "title": "Connect Port and Host Test",
     "tags": ["connection", "test"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-135.html"
   },
   {
     "number": 136,
     "title": "Connect IP Address?",
     "tags": ["connection"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-136.html"
   },
   {
     "number": 140,
     "title": "General Free Tier Change Region",
     "tags": ["region"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-140.html"
   },
   {
     "number": 142,
     "title": "Connect Command line tools",
     "tags": ["connection", "tools"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-142.html"
   },
   {
     "number": 144,
     "title": "Copy (clone) a collection within a cluster",
     "tags": ["clone"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-144.html"
   },
   {
     "number": 145,
     "title": "Copy (clone) a database within a cluster",
     "tags": ["clone"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-145.html"
   },
   {
     "number": 146,
     "title": "General Import Data",
     "tags": ["import"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-146.html"
   },
   {
     "number": 149,
     "title": "General Migrate to NoSQL",
     "tags": ["no-sql"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-149.html"
   },
   {
     "number": 150,
     "title": "General Free Tier Scale down",
     "tags": ["scale"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-150.html"
   },
   {
     "number": 152,
     "title": "Help TSE II support requested (FTS)",
     "tags": ["fts", "help"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-152.html"
   },
   {
     "number": 155,
     "title": "Help ticket created (FTS)",
     "tags": ["fts", "help"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-155.html"
   },
   {
     "number": 156,
     "title": "Help ticket resolved (FTS)",
     "tags": ["fts", "help"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-156.html"
   },
   {
     "number": 157,
     "title": "Help ticket update (FTS)",
     "tags": ["fts", "help"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-157.html"
   },
   {
     "number": 158,
     "title": "Account Username Change",
     "tags": ["username"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-158.html"
   },
   {
     "number": 159,
     "title": "Connect Heroku Information",
     "tags": ["connection", "heroku"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-159.html"
   },
   {
     "number": 161,
     "title": "General Compass Information",
     "tags": ["compass"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-161.html"
   },
   {
     "number": 163,
     "title": "General GridFS for Images",
     "tags": ["gridFs"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-163.html"
   },
   {
     "number": 168,
     "title": "General Reply Reopens",
     "tags": ["reopened"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-168.html"
   },
   {
     "number": 170,
     "title": "Alert Disk % Utilization",
     "tags": ["disk", "alert"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-170.html"
   },
   {
     "number": 171,
     "title": "Alert Query Targeting",
     "tags": ["query", "alert"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-171.html"
   },
   {
     "number": 172,
     "title": "Alert System CPU Usage",
     "tags": ["cpu", "alert"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-172.html"
   },
   {
     "number": 175,
     "title": "General Kill Slow Queries",
     "tags": ["slow-queries"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-175.html"
   },
   {
     "number": 183,
     "title": "General Compact Command",
     "tags": ["compact"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-183.html"
   },
   {
     "number": 185,
     "title": "General Existing Disk Space",
     "tags": ["space"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-185.html"
   },
   {
     "number": 186,
     "title": "General Minor Upgrade/Maintenance",
     "tags": ["upgrade", "downtime"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-186.html"
   },
   {
     "number": 188,
     "title": "General Disk Space Reused ",
     "tags": ["space"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-188.html"
   },
   {
     "number": 192,
     "title": "General Atlas Users/Database Users",
     "tags": ["users", "connection"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-192.html"
   },
   {
     "number": 195,
     "title": "General Security and HIPAA Information",
     "tags": ["security", "hipaa"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-195.html"
   },
   {
     "number": 197,
     "title": "General Staging/Production Environments",
     "tags": ["environment"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-197.html"
   },
   {
     "number": 200,
     "title": "General Atlas Use Cases",
     "tags": ["use-case", "Atlas"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-200.html"
   },
   {
     "number": 201,
     "title": "General Best Practices Guides",
     "tags": ["guide"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-201.html"
   },
   {
     "number": 204,
     "title": "General Create Cloud Manager Account",
     "tags": ["cm", "account"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-204.html"
   },
   {
     "number": 206,
     "title": "General Download Logs",
     "tags": ["logs"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-206.html"
   },
   {
     "number": 207,
     "title": "General Download MongoDB ",
     "tags": ["on-premise"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-207.html"
   },
   {
     "number": 209,
     "title": "General Free Tier Limitations",
     "tags": ["free-tier"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-209.html"
   },
   {
     "number": 211,
     "title": "General New Atlas User",
     "tags": ["new-user"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-211.html"
   },
   {
     "number": 212,
     "title": "Rename a Cluster",
     "tags": ["rename"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-212.html"
   },
   {
     "number": 217,
     "title": "Gather Browser Console Information ",
     "tags": ["console", "log"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-217.html"
   },
   {
     "number": 221,
     "title": "(APPX) Troubleshooting Atlas App Services 'service not found'",
     "tags": ["Appx"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-221.html"
   },
   {
     "number": 223,
     "title": "App Services - UI modification not reflected in the App Services Application",
     "tags": ["Appx"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-223.html"
   },
   {
     "number": 228,
     "title": "(APPX) App Services connection utilization in Atlas",
     "tags": ["Appx"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-228.html"
   },
   {
     "number": 239,
     "title": "Realm Unauthorized Error 403",
     "tags": ["Appx"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-239.html"
   },
   {
     "number": 240,
     "title": "pp Services Authentication via 'non-user' is unsupported",
     "tags": ["Appx"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-240.html"
   },
   {
     "number": 241,
     "title": "(APPX) Suspended Database Trigger",
     "tags": ["Appx"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-241.html"
   },
   {
     "number": 242,
     "title": "App Services - Unsupported Operators and Commands in App Services",
     "tags": ["Appx"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-242.html"
   },
   {
     "number": 252,
     "title": "Connect Pymongo Certificate Issue",
     "tags": ["pymongo", "certificate", "connection"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-252.html"
   },
   {
     "number": 338,
     "title": "General local vs remote server latency",
     "tags": ["latency"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-338.html"
   },
   {
     "number": 361,
     "title": "CDN Email",
     "tags": ["email"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-361.html"
   },
   {
     "number": 429,
     "title": "(APPX) Billing Free Tier (M0) App Service Charges",
     "tags": ["Appx", "billing"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-429.html"
   },
   {
     "number": 430,
     "title": "General Delete Charts from Project",
     "tags": ["delete", "charts"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-430.html"
   },
   {
     "number": 432,
     "title": "Billing Free tier(M0) Charts charges",
     "tags": ["billing", "FreeTier"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-432.html"
   },
   {
     "number": 434,
     "title": "General Database User Limit Increase",
     "tags": ["limit"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-434.html"
   },
   {
     "number": 435,
     "title": "General Data Deletion (M0 free Tier)/ M2/M5",
     "tags": ["terminate"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-435.html"
   },
   {
     "number": 436,
     "title": "\"General Data Transfer Limit for Shared Tier (M0",
     "tags": [" M2"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-436.html"
   },
   {
     "number": 462,
     "title": "Billing Update Payment Method Error",
     "tags": ["billing", "payment"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-462.html"
   },
   {
     "number": 463,
     "title": "Billing Monthly Threshold Reached",
     "tags": ["billing", "threshold"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-463.html"
   },
   {
     "number": 468,
     "title": "General Cloud Status Page",
     "tags": ["status-page"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-468.html"
   },
   {
     "number": 471,
     "title": "General abusive rude customer",
     "tags": ["deflect", "abuse", "offensive"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-471.html"
   },
   {
     "number": 473,
     "title": "General Personal API Key deprecated",
     "tags": ["API-key"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-473.html"
   },
   {
     "number": 484,
     "title": "Billing admin suspended account",
     "tags": ["billing", "suspend"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-484.html"
   },
   {
     "number": 492,
     "title": "Temporary Community Forum access",
     "tags": ["community"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-492.html"
   },
   {
     "number": 495,
     "title": "General University In browser IDE Space",
     "tags": ["ide", "university"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-495.html"
   },
   {
     "number": 502,
     "title": "Billing serverless RPU costs",
     "tags": ["billing", "rpu", "serverless"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-502.html"
   },
   {
     "number": 508,
     "title": "Failing Rolling Index Builds",
     "tags": ["index"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-508.html"
   },
   {
     "number": 516,
     "title": "(APPX) Create a support case",
     "tags": ["Appx"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-516.html"
   },
   {
     "number": 517,
     "title": "(APPX) New App Service users developers",
     "tags": ["Appx"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-517.html"
   },
   {
     "number": 518,
     "title": "(APPX) Deflect to developer community forum",
     "tags": ["Appx", "community"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-518.html"
   },
   {
     "number": 519,
     "title": "(APPX) Inquiry with tse-experts-app-services",
     "tags": ["Appx"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-519.html"
   },
   {
     "number": 520,
     "title": "(APPX) Deflect In-depth Support",
     "tags": ["Appx"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-520.html"
   },
   {
     "number": 527,
     "title": "Username email address change",
     "tags": ["email"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-527.html"
   },
   {
     "number": 528,
     "title": "Username multiple email address change",
     "tags": ["email"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-528.html"
   },
   {
     "number": 534,
     "title": "** INTERNAL NOTE SUPPORT TO SALES TRANSFER",
     "tags": ["Transfer"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-534.html"
   },
   {
     "number": 535,
     "title": "*INTERNAL NOTE SALES TO SUPPORT TRANSFER",
     "tags": ["transfer"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-535.html"
   },
   {
     "number": 561,
     "title": "Account username mismatch change",
     "tags": ["username"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-561.html"
   },
   {
     "number": 600,
     "title": "General Security breach concern",
     "tags": ["security"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-600.html"
   },
   {
     "number": 616,
     "title": "General Russia/Belarus Sanctions Response",
     "tags": ["russia"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-616.html"
   },
   {
     "number": 624,
     "title": "Version End of Life (EOL 4.4)",
     "tags": ["eol"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-624.html"
   },
   {
     "number": 639,
     "title": "General Professor Academia for Educators",
     "tags": ["Educators"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-639.html"
   },
   {
     "number": 640,
     "title": "Billing RBI regulation payment options",
     "tags": ["india", "payment"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-640.html"
   },
   {
     "number": 655,
     "title": "Lost Primary",
     "tags": ["primary"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-655.html"
   },
   {
     "number": 656,
     "title": "Disk space % used on Data Partition ",
     "tags": ["space"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-656.html"
   },
   {
     "number": 674,
     "title": "User Time Zone Preference",
     "tags": ["timezone"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-674.html"
   },
   {
     "number": 678,
     "title": "Unable to Reuse Deleted Account's Email (permanent)",
     "tags": ["email"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-678.html"
   },
   {
     "number": 686,
     "title": "FTS Worthiness - Finding the Impact of the Issue",
     "tags": ["fts"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-686.html"
   },
   {
     "number": 689,
     "title": "Flex Consulting",
     "tags": ["support"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-689.html"
   },
   {
     "number": 705,
     "title": "Email Verification Link Expired",
     "tags": ["email"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-705.html"
   },
   {
     "number": 717,
     "title": "Atlas SQL - Tableau ",
     "tags": ["Tableau"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-717.html"
   },
   {
     "number": 721,
     "title": "Non-SLA for Basic in-app chat support",
     "tags": ["sla"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-721.html"
   },
   {
     "number": 733,
     "title": "General FedRamp users",
     "tags": ["fedramp"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-733.html"
   },
   {
     "number": 734,
     "title": "FedRamp User No Access To Portal",
     "tags": ["fedramp"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-734.html"
   },
   {
     "number": 735,
     "title": "FedRamp User No Access & Prod Down",
     "tags": ["fedramp"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-735.html"
   },
   {
     "number": 748,
     "title": "Cloud Self-Serve Customer Requesting Tax refund",
     "tags": ["tax", "refund"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-748.html"
   },
   {
     "number": 767,
     "title": "End of shift - Leave Chat Open",
     "tags": ["eod"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-767.html"
   },
   {
     "number": 768,
     "title": "End of shift - Close Chat",
     "tags": ["eod"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-768.html"
   },
   {
     "number": 771,
     "title": "Fix Connection Issues ",
     "tags": ["connection"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-771.html"
   },
   {
     "number": 778,
     "title": "Unable to Pay Pending Invoice",
     "tags": ["billing", "payment"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-778.html"
   },
   {
     "number": 789,
     "title": "Resume Long Paused M0 cluster (snapshot version error)",
     "tags": ["version", "resume"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-789.html"
   },
   {
     "number": 808,
     "title": "Billing Change Details on Closed Invoice",
     "tags": ["billing", "invoice"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-808.html"
   },
   {
     "number": 812,
     "title": "Drop Database or Drop Collection Button Not Visible",
     "tags": ["ui"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-812.html"
   },
   {
     "number": 846,
     "title": "Regaining Organization Owner Access",
     "tags": ["owner"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-846.html"
   },
   {
     "number": 847,
     "title": "Payment Status as Processing (Indian card holders)",
     "tags": ["india", "payment"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-847.html"
   },
   {
     "number": 855,
     "title": "TS COMMS PLAYBOOK - INFOSEC-36767 ",
     "tags": ["security"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-855.html"
   },
   {
     "number": 865,
     "title": "Trigger Limit not increased with Cluster Upgrade",
     "tags": ["trigger"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-865.html"
   },
   {
     "number": 868,
     "title": "Unable to authenticate via GitHub",
     "tags": ["Github"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-868.html"
   },
   {
     "number": 877,
     "title": "Upgrade related performance issue",
     "tags": ["upgrade", "downtime"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-877.html"
   },
   {
     "number": 883,
     "title": "Connect via VS Code",
     "tags": ["vsc", "connection"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-883.html"
   },
   {
     "number": 884,
     "title": "Billing Serverless WPU Reimbursement Program",
     "tags": ["serverless", "Billing"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-884.html"
   },
   {
     "number": 999,
     "title": "EOL for Support of Amazon Linux 1 (AL1) on Cloud Manager",
     "tags": ["eol"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-999.html"
   },
   {
     "number": 1000,
     "title": "Customer Cannot View Collections in the Atlas UI",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1000.html"
   },
   {
     "number": 1001,
     "title": "Charts - API exists? * Charts - API exists?",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1001.html"
   },
   {
     "number": 1002,
     "title": "Customer Cannot View Collections in the Atlas UI",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1002.html"
   },
   {
     "number": 1003,
     "title": "marty - student",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1003.html"
   },
   {
     "number": 1004,
     "title": "additional costs",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1004.html"
   },
   {
     "number": 1005,
     "title": "Atlas Pricing",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1005.html"
   },
   {
     "number": 1006,
     "title": "BK - SOC 2 (unassigned account)",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1006.html"
   },
   {
     "number": 1007,
     "title": "Book some time",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1007.html"
   },
   {
     "number": 1008,
     "title": "Brazil-- SDR",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1008.html"
   },
   {
     "number": 1009,
     "title": "Catherina - Calendar",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1009.html"
   },
   {
     "number": 1010,
     "title": "catherina - over the weekend",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1010.html"
   },
   {
     "number": 1011,
     "title": "Catherina-- late reply spanish",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1011.html"
   },
   {
     "number": 1012,
     "title": "Chili Piper Booking Form",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1012.html"
   },
   {
     "number": 1013,
     "title": "Colin: Community Questions",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1013.html"
   },
   {
     "number": 1014,
     "title": "Colin: Search Pricing",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1014.html"
   },
   {
     "number": 1015,
     "title": "Colin: SOC 2 Best Practice",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1015.html"
   },
   {
     "number": 1016,
     "title": "comm resource",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1016.html"
   },
   {
     "number": 1017,
     "title": "Community Question",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1017.html"
   },
   {
     "number": 1018,
     "title": "Compliance report reply",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1018.html"
   },
   {
     "number": 1019,
     "title": "Dar - intro",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1019.html"
   },
   {
     "number": 1020,
     "title": "Dar- open",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1020.html"
   },
   {
     "number": 1021,
     "title": "Dark Mode Support Reply",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1021.html"
   },
   {
     "number": 1022,
     "title": "Deflect to support triage- Manav",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1022.html"
   },
   {
     "number": 1023,
     "title": "dev support",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1023.html"
   },
   {
     "number": 1024,
     "title": "Developer Certification Exam",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1024.html"
   },
   {
     "number": 1025,
     "title": "EA call request",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1025.html"
   },
   {
     "number": 1026,
     "title": "Ellie / Apply credits to Atlas",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1026.html"
   },
   {
     "number": 1027,
     "title": "Ellie / Atlas pricing page",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1027.html"
   },
   {
     "number": 1028,
     "title": "Ellie / Close (no email)",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1028.html"
   },
   {
     "number": 1029,
     "title": "Ellie / Connect over email",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1029.html"
   },
   {
     "number": 1030,
     "title": "Ellie / Tax",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1030.html"
   },
   {
     "number": 1031,
     "title": "Ellie /Free Tier",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1031.html"
   },
   {
     "number": 1032,
     "title": "Ellie /Starter",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1032.html"
   },
   {
     "number": 1033,
     "title": "Ellie /Startup Contact",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1033.html"
   },
   {
     "number": 1034,
     "title": "Ellie/ Billing",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1034.html"
   },
   {
     "number": 1035,
     "title": "Ellie/ Resources for Community",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1035.html"
   },
   {
     "number": 1036,
     "title": "Ellie/ Start-up programme",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1036.html"
   },
   {
     "number": 1037,
     "title": "Enterprise Advance COST",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1037.html"
   },
   {
     "number": 1038,
     "title": "Enterprise Advanced - Mark",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1038.html"
   },
   {
     "number": 1039,
     "title": "Harshit's Intro",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1039.html"
   },
   {
     "number": 1040,
     "title": "Indya Atlas",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1040.html"
   },
   {
     "number": 1041,
     "title": "Indya bye",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1041.html"
   },
   {
     "number": 1042,
     "title": "Indya dev forums",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1042.html"
   },
   {
     "number": 1043,
     "title": "Indya mdb university",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1043.html"
   },
   {
     "number": 1044,
     "title": "jenny atlas only",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1044.html"
   },
   {
     "number": 1045,
     "title": "Jordy Atlas Username Password",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1045.html"
   },
   {
     "number": 1046,
     "title": "Jordy Subscription",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1046.html"
   },
   {
     "number": 1047,
     "title": "Lizna/ starter",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1047.html"
   },
   {
     "number": 1048,
     "title": "Lizna/Book a meeting",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1048.html"
   },
   {
     "number": 1049,
     "title": "mahima closing convo",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1049.html"
   },
   {
     "number": 1050,
     "title": "Mahima Intro 1",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1050.html"
   },
   {
     "number": 1051,
     "title": "marty - BBA",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1051.html"
   },
   {
     "number": 1052,
     "title": "Marty - Calendar",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1052.html"
   },
   {
     "number": 1053,
     "title": "Marty - Call",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1053.html"
   },
   {
     "number": 1054,
     "title": "Marty - Close",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1054.html"
   },
   {
     "number": 1055,
     "title": "Marty - cluster",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1055.html"
   },
   {
     "number": 1056,
     "title": "Marty - Duplicate",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1056.html"
   },
   {
     "number": 1057,
     "title": "marty - end",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1057.html"
   },
   {
     "number": 1058,
     "title": "Marty - event",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1058.html"
   },
   {
     "number": 1059,
     "title": "marty - forum",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1059.html"
   },
   {
     "number": 1060,
     "title": "Marty - internal",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1060.html"
   },
   {
     "number": 1061,
     "title": "Marty - Intro",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1061.html"
   },
   {
     "number": 1062,
     "title": "Marty - on-prem vs atlas",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1062.html"
   },
   {
     "number": 1063,
     "title": "Marty - pass",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1063.html"
   },
   {
     "number": 1064,
     "title": "marty - price",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1064.html"
   },
   {
     "number": 1065,
     "title": "marty - price",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1065.html"
   },
   {
     "number": 1066,
     "title": "Marty - pricing",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1066.html"
   },
   {
     "number": 1067,
     "title": "Marty - Pricing Pushback",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1067.html"
   },
   {
     "number": 1068,
     "title": "Marty - Speak Today?",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1068.html"
   },
   {
     "number": 1069,
     "title": "Marty - Support",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1069.html"
   },
   {
     "number": 1070,
     "title": "Marty - Uni",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1070.html"
   },
   {
     "number": 1071,
     "title": "marty-training",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1071.html"
   },
   {
     "number": 1072,
     "title": "MongoDB Community",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1072.html"
   },
   {
     "number": 1073,
     "title": "MongoDB Community",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1073.html"
   },
   {
     "number": 1074,
     "title": "NDA Jordy",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1074.html"
   },
   {
     "number": 1075,
     "title": "no response",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1075.html"
   },
   {
     "number": 1076,
     "title": "No response",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1076.html"
   },
   {
     "number": 1077,
     "title": "no response lavish",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1077.html"
   },
   {
     "number": 1078,
     "title": "Password Reset Support Portal",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1078.html"
   },
   {
     "number": 1079,
     "title": "Please wait",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1079.html"
   },
   {
     "number": 1080,
     "title": "Pricing Ques",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1080.html"
   },
   {
     "number": 1081,
     "title": "Pricing Request",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1081.html"
   },
   {
     "number": 1082,
     "title": "RCA (Root Cause Analysis) Request",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1082.html"
   },
   {
     "number": 1083,
     "title": "Request Compliance Reports",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1083.html"
   },
   {
     "number": 1084,
     "title": "Sales direct to online support form",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1084.html"
   },
   {
     "number": 1085,
     "title": "Sales to Support (Customer Reply)",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1085.html"
   },
   {
     "number": 1086,
     "title": "Services - Yulia",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1086.html"
   },
   {
     "number": 1087,
     "title": "Simon / calendar",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1087.html"
   },
   {
     "number": 1088,
     "title": "Simon / call",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1088.html"
   },
   {
     "number": 1089,
     "title": "Simon / close convo",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1089.html"
   },
   {
     "number": 1090,
     "title": "Simon / intro",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1090.html"
   },
   {
     "number": 1091,
     "title": "Simon / on prem v Atlas",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1091.html"
   },
   {
     "number": 1092,
     "title": "Simon / Pass",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1092.html"
   },
   {
     "number": 1093,
     "title": "Simon / Price",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1093.html"
   },
   {
     "number": 1094,
     "title": "Simon / Price pushback",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1094.html"
   },
   {
     "number": 1095,
     "title": "Simon / Pricing",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1095.html"
   },
   {
     "number": 1096,
     "title": "Simon / Uni",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1096.html"
   },
   {
     "number": 1097,
     "title": "SOC2",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1097.html"
   },
   {
     "number": 1098,
     "title": "Speak today",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1098.html"
   },
   {
     "number": 1099,
     "title": "Stephane: EA - Initial Information",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1099.html"
   },
   {
     "number": 1100,
     "title": "Submit Bugs",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1100.html"
   },
   {
     "number": 1101,
     "title": "Unresponsive Chats",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1101.html"
   },
   {
     "number": 1102,
     "title": "Use Case Email/Phone Request",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1102.html"
   },
   {
     "number": 1103,
     "title": "Vedant Intro",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1103.html"
   },
   {
     "number": 1104,
     "title": "VG - No Reply",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1104.html"
   },
   {
     "number": 1105,
     "title": "vg + sales qualified",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1105.html"
   },
   {
     "number": 1106,
     "title": "VG Aud",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1106.html"
   },
   {
     "number": 1107,
     "title": "vg billing",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1107.html"
   },
   {
     "number": 1108,
     "title": "VG Call",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1108.html"
   },
   {
     "number": 1109,
     "title": "VG Close Convo",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1109.html"
   },
   {
     "number": 1110,
     "title": "VG Costumer Transfer Support",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1110.html"
   },
   {
     "number": 1111,
     "title": "VG Demo",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1111.html"
   },
   {
     "number": 1112,
     "title": "VG enterprise Pricing",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1112.html"
   },
   {
     "number": 1113,
     "title": "VG Intro",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1113.html"
   },
   {
     "number": 1114,
     "title": "VG Meeting",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1114.html"
   },
   {
     "number": 1115,
     "title": "VG Narty",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1115.html"
   },
   {
     "number": 1116,
     "title": "VG no op",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1116.html"
   },
   {
     "number": 1117,
     "title": "VG Price Pushback",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1117.html"
   },
   {
     "number": 1118,
     "title": "VG Start up",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1118.html"
   },
   {
     "number": 1119,
     "title": "VG Support Community",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1119.html"
   },
   {
     "number": 1120,
     "title": "VG Support Internal",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1120.html"
   },
   {
     "number": 1121,
     "title": "VG Uni",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1121.html"
   },
   {
     "number": 1122,
     "title": "VG.A Support Atlas",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1122.html"
   },
   {
     "number": 1123,
     "title": "VG.S - Support to Sales _ Support plan",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1123.html"
   },
   {
     "number": 1124,
     "title": "wired tiger",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1124.html"
   },
   {
     "number": 1125,
     "title": "Yulia / Close (no email)",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1125.html"
   },
   {
     "number": 1126,
     "title": "Yulia / Invitation",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1126.html"
   },
   {
     "number": 1127,
     "title": "Yulia / Tax",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1127.html"
   },
   {
     "number": 1128,
     "title": "Yulia- Ask customer to intro themselves",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1128.html"
   },
   {
     "number": 1129,
     "title": "Yulia/ starter",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1129.html"
   },
   {
     "number": 1130,
     "title": "Yulia/ Apply credits to Atlas",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1130.html"
   },
   {
     "number": 1131,
     "title": "Yulia/ Billing",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1131.html"
   },
   {
     "number": 1132,
     "title": "Yulia/ Connect over email",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1132.html"
   },
   {
     "number": 1133,
     "title": "Yulia/ Resources for Community",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1133.html"
   },
   {
     "number": 1134,
     "title": "Yulia/ Start-up",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1134.html"
   },
   {
     "number": 1135,
     "title": "Yulia/ Triage ***",
     "tags": ["Sales"],
     "text": "",
-    "description": ""
+    "description": "",
+    "template": "templates/macros/macro-1135.html"
   }
 ]

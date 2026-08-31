@@ -1,0 +1,170 @@
+[
+  {
+    "accesskey": "ev-atlashelp",
+    "title": "Invite to open a chat window",
+    "tags": ["email", "chat", "invite"],
+    "template": "templates/snippet/ev-atlashelp.html"
+  },
+  {
+    "accesskey": "ev-case-close",
+    "title": "Close a support case",
+    "tags": ["support", "case"],
+    "template": "templates/snippet/ev-case-close.html"
+  },
+  {
+    "accesskey": "ev-case-hi",
+    "title": "IRG for a support case",
+    "tags": ["support", "case"],
+    "template": "templates/snippet/ev-case-hi.html"
+  },
+  {
+    "accesskey": "ev-case-note",
+    "title": "Add a note to a support case",
+    "tags": ["support", "case", "note", "style"],
+    "template": "templates/snippet/ev-case-note.html"
+  },
+  {
+    "accesskey": "template-statement",
+    "title": "Add an internal statement to a support case",
+    "tags": ["support", "case", "note", "style"],
+    "template": "templates/snippet/template-statement.html"
+  },
+  {
+    "accesskey": "ev-close-monday",
+    "title": "Deflection for Weekend",
+    "tags": ["support", "case", "note", "style"],
+    "template": "templates/snippet/ev-close-monday.html"
+  },
+  {
+    "accesskey": "ev-close-tomorrow",
+    "title": "Deflection for EOD",
+    "tags": ["support", "case", "note", "style"],
+    "template": "templates/snippet/ev-close-tomorrow.html"
+  },
+  {
+    "accesskey": "ev-credits",
+    "title": "Explanation about credits on Organization",
+    "tags": ["support", "case", "credits"],
+    "template": "templates/snippet/ev-credits.html"
+  },
+  {
+    "accesskey": "ev-desc",
+    "title": "(Mult) statements for Describe the issue",
+    "tags": ["support", "case", "description"],
+    "template": "templates/snippet/ev-desc.html"
+  },
+  {
+    "accesskey": "ev-downtime",
+    "title": "Explanation about downtime due Modification/maintenance",
+    "tags": ["support", "case", "downtime"],
+    "template": "templates/snippet/ev-downtime .html"
+  },
+  {
+    "accesskey": "ev-dup",
+    "title": "Closing message when a chat is duplicated",
+    "tags": ["support", "case", "note", "style"],
+    "template": "templates/snippet/ev-dup.html"
+  },
+  {
+    "accesskey": "ev-email",
+    "title": "Request for email address to Confirm on MFA or validation",
+    "tags": ["support", "case", "note", "style"],
+    "template": "templates/snippet/ev-email.html"
+  },
+  {
+    "accesskey": "ev-noreply",
+    "title": "No reply/updates  for chat",
+    "tags": ["support", "case", "note", "style"],
+    "template": "templates/snippet/ev-noreply.html"
+  },
+  {
+    "accesskey": "ev-orginv",
+    "title": "Billing Request information about organization or Invoice",
+    "tags": ["billing", "names","invoice"],
+    "template": "templates/snippet/ev-orginv.html"
+  },
+  {
+    "accesskey": "ev-policy",
+    "title": "explains Change on organization",
+    "tags": ["support", "case", "note", "style"],
+    "template": "templates/snippet/ev-policy.html"
+  },
+  {
+    "accesskey": "ev-projclust",
+    "title": "Request for information about project or cluster",
+    "tags": ["support", "case", "note", "style"],
+    "template": "templates/snippet/ev-projclust.html"
+  },
+  {
+    "accesskey": "ev-rca",
+    "title": "Deflection for any Root Cause Analysis Not included on basic",
+    "tags": ["support", "case", "note", "style"],
+    "template": "templates/snippet/ev-rca.html"
+  },
+  {
+    "accesskey": "ev-shift",
+    "title": "EOD message for shift change",
+    "tags": ["support", "case", "note", "style"],
+    "template": "templates/snippet/ev-shift.html"
+  },
+  {
+    "accesskey": "ev-sla",
+    "title": "(Mult) Explains delay on response or resolution",
+    "tags": ["support", "case", "note", "style"],
+    "template": "templates/snippet/ev-sla.html"
+  },
+  {
+    "accesskey": "ev-spanish",
+    "title": "Disclaimer for lenguage barrier",
+    "tags": ["support", "case", "note", "style"],
+    "template": "templates/snippet/ev-spanish.html"
+  },
+  {
+    "accesskey": "ev-ticket",
+    "title": "(Mult) Ticket created/follow-up/close/MTM",
+    "tags": ["support", "case", "note", "style"],
+    "template": "templates/snippet/ev-ticket.html"
+  },
+  {
+    "accesskey": "ev-unsuspended",
+    "title": "Explanation for unsuspension of account",
+    "tags": ["support", "case", "note", "style"],
+    "template": "templates/snippet/ev-unsuspended.html"
+  },
+  {
+    "accesskey": "ev-wait-all",
+    "title": "(Mult) messages for waiting on customer response",
+    "tags": ["support", "case", "note", "style"],
+    "template": "templates/snippet/ev-wait-all.html"
+  },
+  {
+    "accesskey": "ev-close-all",
+    "title": "(Mult)  messages for closing",
+    "tags": ["support", "case", "note", "style"],
+    "template": "templates/snippet/ev-close-all.html"
+  },
+  {
+    "accesskey": "ev-deflect",
+    "title": "(Mult)  messages for deflecting",
+    "tags": ["support", "case", "note", "style"],
+    "template": "templates/snippet/ev-deflect.html"
+  },
+  {
+    "accesskey": "ev-close-na",
+    "title": "(Mult)  messages for closing when there is no response (N/A)",
+    "tags": ["support", "case", "note", "style"],
+    "template": "templates/snippet/ev-close-na.html"
+  },
+  {
+    "accesskey": "ev-openchat",
+    "title": "How to open a new chat",
+    "tags": ["support", "case", "note", "style"],
+    "template": "templates/snippet/ev-openchat.html"
+  },
+  {
+    "accesskey": "ev-nodes-down",
+    "title": "ev-nodes-down: messages for when nodes are down",
+    "tags": ["support", "case", "note", "style"],
+    "template": "templates/snippet/ev-nodes-down.html"
+  }
+]

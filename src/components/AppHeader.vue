@@ -79,7 +79,7 @@
           <a
             href="#"
             class="text-light fs-5"
-            title="MFA Reset"
+            title="Account access: MFA, Email"
             data-bs-toggle="modal"
             data-bs-target="#mfaResetModal"
             @click.prevent
@@ -87,6 +87,33 @@
             <i class="bi bi-lock"></i>
           </a>
 
+          <form
+            class="d-flex"
+            action="https://www.google.com/search"
+            method="GET"
+            target="_blank"
+          >
+            <input
+              class="form-control me-2"
+              type="search"
+              name="q"
+              placeholder="Search Google"
+            />
+            <button class="btn btn-outline-light">
+              <i class="bi bi-search-heart-fill"></i>
+            </button>
+          </form>
+          
+          <a
+            href="#"
+            class="text-light fs-5"
+            title="Contact"
+            data-bs-toggle="modal"
+            data-bs-target="#contactModal"
+            @click.prevent
+          >
+            <i class="bi bi-menu-app"></i>
+          </a>
           <!-- INFO -->
           <a
             href="#"
@@ -118,31 +145,162 @@
           >
             <i class="bi bi-gear"></i>
           </a>
-
-          <form
-            class="d-flex"
-            action="https://www.google.com/search"
-            method="GET"
-            target="_blank"
-          >
-            <input
-              class="form-control me-2"
-              type="search"
-              name="q"
-              placeholder="Search Google"
-            />
-            <button class="btn btn-outline-light">
-              <i class="bi bi-search-heart-fill"></i>
-            </button>
-          </form>
         </div>
       </div>
     </div>
   </nav>
 
   <!-- ===================== MODALS ===================== -->
-  <!-- Each modal is a plain Bootstrap 5 modal markup block. They live here
-       so they're available site-wide (site header renders on every route). -->
+
+  <!--  ==== TSE-MODALS  ===== -->
+  <!-- Quick Search: A single text input plus a grid of "search engine" buttons loaded from
+       an external JSON file (public/data/search-engines.json). Buttons are
+       grouped by their `source` field (in a fixed display order) with an
+       <hr> separating each group, mirroring the reference vanilla-JS version. -->
+  <div
+    class="modal fade"
+    id="searchModal"
+    tabindex="-1"
+    aria-labelledby="searchModalLabel"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="searchModalLabel">
+            <i class="bi bi-search me-2"></i>Quick Search
+          </h5>
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Close"
+          ></button>
+        </div>
+        <div class="modal-body">
+          <!-- The simple query form. We prevent default submit (no page
+               reload) - buttons below read this input's value on click. -->
+          <form class="mb-4" @submit.prevent>
+            <label for="searchQueryInput" class="form-label">Query:</label>
+            <input
+              id="searchQueryInput"
+              v-model="searchQuery"
+              type="text"
+              class="form-control"
+              placeholder="Type a search term..."
+              @keyup.enter.prevent
+            />
+          </form>
+
+          <div
+            v-if="searchEnginesLoading"
+            class="d-flex align-items-center gap-2 text-muted"
+          >
+            <span class="spinner-border spinner-border-sm"></span> Loading
+            search engines...
+          </div>
+          <div v-else-if="searchEnginesError" class="alert alert-danger">
+            Failed to load search engines: {{ searchEnginesError }}
+            <button
+              class="btn btn-sm btn-outline-danger ms-2"
+              @click="loadSearchEngines()"
+            >
+              Retry
+            </button>
+          </div>
+
+          <!-- One block per source group, separated by <hr> -->
+          <div v-else>
+            <div
+              v-for="(group, index) in groupedSearchEngines"
+              :key="group.source"
+            >
+              <h5 class="mb-3">{{ group.source }}</h5>
+              <div class="d-flex flex-wrap gap-2">
+                <button
+                  v-for="engine in group.items"
+                  :key="engine._id"
+                  type="button"
+                  :class="[
+                    'btn',
+                    sourceButtonClasses[group.source] || 'btn-dark',
+                    'btn-sm',
+                  ]"
+                  @click="handleSearch(engine)"
+                >
+                  {{ engine.label }}
+                </button>
+              </div>
+              <hr v-if="index < groupedSearchEngines.length - 1" class="my-4" />
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-dismiss="modal"
+          >
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MFA Reset (Steps) -->
+  <div
+    class="modal fade"
+    id="mfaResetModal"
+    tabindex="-1"
+    aria-labelledby="mfaResetModalLabel"
+    aria-hidden="true"
+  >
+
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="mfaResetModalLabel"><i class="bi bi-lock me-2"></i>
+            Account access (MFA, Email)</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" ></button>
+        </div>
+        <div class="modal-body">
+          <ul class="nav nav-tabs" role="tablist">
+            <li class="nav-item active" role="presentation">
+		          <button class="nav-link active" id="mdtab-mfa" data-bs-toggle="tab" data-bs-target="#mtab-mfa" 
+                type="button" role="tab" aria-selected="true">MFA Reset</button></li>
+            <li class="nav-item" role="presentation">
+		          <button class="nav-link" id="mdtab-email" data-bs-toggle="tab" data-bs-target="#mtab-email" 
+                type="button" role="tab" aria-selected="true">Email</button></li>
+            <li class="nav-item" role="presentation">
+		          <button class="nav-link" id="mdtab-sso" data-bs-toggle="tab" data-bs-target="#mtab-sso" 
+                type="button" role="tab" aria-selected="true">SSO</button></li>
+
+          </ul>
+          <div class="tab-content border border-top-0 p-3 bg-white">
+	          <div class="tab-pane fade show active" id="mtab-mfa" role="tabpanel">
+              <!-- MFA reset content goes here -->            
+              <div v-template-url="resolveTemplate('templates/modal/mfa-reset.html')"></div>
+            </div>
+            <div class="tab-pane fade show" id="mtab-email" role="tabpanel">              
+              <!-- Email Restrictions/Ownership -->            
+              <div v-template-url="resolveTemplate('templates/modal/email-restriction.html')"></div>
+            </div>
+            <div class="tab-pane fade show" id="mtab-sso" role="tabpanel">              
+              <!-- SSO Drafts -->            
+              <div v-template-url="resolveTemplate('templates/modal/sso-drafts.html')"></div>
+            </div>
+          </div>          
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+  <!-- TEMPLATE MODALS:
+    Each modal is a plain Bootstrap 5 modal markup block. They live here
+    so they're available site-wide (site header renders on every route). -->
 
   <!-- Info modal -->
   <div
@@ -248,7 +406,7 @@
       </div>
     </div>
   </div>
-
+  
   <!-- Settings modal -->
   <div
     class="modal fade"
@@ -298,135 +456,6 @@
           <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
             Save
           </button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Quick Search modal -->
-  <!-- A single text input plus a grid of "search engine" buttons loaded from
-       an external JSON file (public/data/search-engines.json). Buttons are
-       grouped by their `source` field (in a fixed display order) with an
-       <hr> separating each group, mirroring the reference vanilla-JS version. -->
-  <div
-    class="modal fade"
-    id="searchModal"
-    tabindex="-1"
-    aria-labelledby="searchModalLabel"
-    aria-hidden="true"
-  >
-    <div class="modal-dialog modal-lg">
-      <div class="modal-content">
-        <div class="modal-header">
-          <h5 class="modal-title" id="searchModalLabel">
-            <i class="bi bi-search me-2"></i>Quick Search
-          </h5>
-          <button
-            type="button"
-            class="btn-close"
-            data-bs-dismiss="modal"
-            aria-label="Close"
-          ></button>
-        </div>
-        <div class="modal-body">
-          <!-- The simple query form. We prevent default submit (no page
-               reload) - buttons below read this input's value on click. -->
-          <form class="mb-4" @submit.prevent>
-            <label for="searchQueryInput" class="form-label">Query:</label>
-            <input
-              id="searchQueryInput"
-              v-model="searchQuery"
-              type="text"
-              class="form-control"
-              placeholder="Type a search term..."
-              @keyup.enter.prevent
-            />
-          </form>
-
-          <div
-            v-if="searchEnginesLoading"
-            class="d-flex align-items-center gap-2 text-muted"
-          >
-            <span class="spinner-border spinner-border-sm"></span> Loading
-            search engines...
-          </div>
-          <div v-else-if="searchEnginesError" class="alert alert-danger">
-            Failed to load search engines: {{ searchEnginesError }}
-            <button
-              class="btn btn-sm btn-outline-danger ms-2"
-              @click="loadSearchEngines()"
-            >
-              Retry
-            </button>
-          </div>
-
-          <!-- One block per source group, separated by <hr> -->
-          <div v-else>
-            <div
-              v-for="(group, index) in groupedSearchEngines"
-              :key="group.source"
-            >
-              <h5 class="mb-3">{{ group.source }}</h5>
-              <div class="d-flex flex-wrap gap-2">
-                <button
-                  v-for="engine in group.items"
-                  :key="engine._id"
-                  type="button"
-                  :class="[
-                    'btn',
-                    sourceButtonClasses[group.source] || 'btn-dark',
-                    'btn-sm',
-                  ]"
-                  @click="handleSearch(engine)"
-                >
-                  {{ engine.label }}
-                </button>
-              </div>
-              <hr v-if="index < groupedSearchEngines.length - 1" class="my-4" />
-            </div>
-          </div>
-        </div>
-        <div class="modal-footer">
-          <button
-            type="button"
-            class="btn btn-secondary"
-            data-bs-dismiss="modal"
-          >
-            Close
-          </button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Modal for MFA Reset -->
-
-  <div
-    class="modal fade"
-    id="mfaResetModal"
-    tabindex="-1"
-    aria-labelledby="mfaResetModalLabel"
-    aria-hidden="true"
-  >
-    <div class="modal-dialog modal-lg">
-      <div class="modal-content">
-        <div class="modal-header">
-          <h5 class="modal-title" id="mfaResetModalLabel">
-            <i class="bi bi-lock me-2"></i>MFA Reset
-          </h5>
-          <button
-            type="button"
-            class="btn-close"
-            data-bs-dismiss="modal"
-            aria-label="Close"
-          ></button>
-        </div>
-        <div class="modal-body">
-          <!-- MFA reset content goes here -->
-          <b>MFA Reset Content</b>
-          <div
-            v-template-url="resolveTemplate('templates/modal/mfa-reset.html')"
-          ></div>
         </div>
       </div>
     </div>

@@ -86,3 +86,127 @@ from the S3 origin (S3 alone can't do this rewrite).
   HTML file and injects it into the element - conceptually the same as
   AngularJS's `templateUrl` on a directive/component. Used throughout the
   Common Reply accordion items (`public/templates/reply/*.html`).
+
+
+
+ ## Codebase Overview
+## Codebase Overview
+
+This project is a small `Vue 3 + Vite + Bootstrap 5` static app that behaves like a lightweight internal tools portal.
+
+### How it starts
+
+- `index.html` mounts the app into `#app`
+- `src/main.js` creates the Vue app, installs Vue Router, loads Bootstrap CSS/JS and Bootstrap Icons, loads project CSS, and registers the global `v-template-url` directive
+- `src/App.vue` provides the shared app shell: header, routed page content, and footer
+
+### Routing
+
+Routing lives in `src/router/index.js`.
+
+The app defines these routes:
+
+- `/`
+- `/common-links`
+- `/common-reply`
+- `/faqs`
+- `/gallery`
+- `/macros`
+
+Routes are lazy-loaded. The router uses `createWebHashHistory()` so the app works cleanly on AWS S3 static hosting without server-side rewrite rules.
+
+### Main structure
+
+The most important shared component is `src/components/AppHeader.vue`.
+
+It contains:
+
+- the top navigation
+- site-wide Bootstrap modals
+- a quick-search tool
+- an MFA reset modal
+- a simple Google search form
+
+### Where data comes from
+
+There is no backend in this repository.
+
+Most content is loaded at runtime from static JSON files under `public/data/`, including:
+
+- `common-links.json`
+- `common-reply.json`
+- `faqs.json`
+- `gallery.json`
+- `intercom-macros.json`
+- `search-engines.json`
+
+Fetching is centralized in `src/composables/useFetch.js`, a small reusable composable that exposes:
+
+- `data`
+- `error`
+- `loading`
+- `load()`
+
+This keeps the views simple and makes it easy to swap static files for real HTTPS APIs later.
+
+### Views
+
+- `src/views/Home.vue`: landing page with navigation cards
+- `src/views/CommonLinks.vue`: searchable, expandable link catalog
+- `src/views/CommonReply.vue`: tab and accordion UI driven by JSON
+- `src/views/Faqs.vue`: grouped FAQ accordions
+- `src/views/Gallery.vue`: JSON-driven image gallery with modal preview
+- `src/views/Macros.vue`: filterable macro/snippet list
+
+### HTML template injection
+
+One unusual part of this codebase is `src/directives/templateUrl.js`.
+
+The global `v-template-url` directive:
+
+1. fetches an external `.html` file
+2. injects it into the element with `innerHTML`
+3. caches templates in memory
+4. binds click handlers for elements marked with `data-action`
+
+Those actions are implemented in `src/assets/scripts/templateActions.js`.
+
+Template paths are resolved with `resolveTemplate()` from `src/assets/scripts/utils.js`, which prepends `import.meta.env.BASE_URL` so template fetches still work when the app is deployed under a subpath.
+
+Important: HTML loaded this way is not compiled by Vue, so Vue directives like `@click` inside those partials will not work.
+
+### State management
+
+There is no global store such as Pinia or Vuex.
+
+State is kept locally inside components with Vue primitives like `ref`, `reactive`, and `computed`.
+
+### Styling and build
+
+- `src/assets/styles/custom.css` contains project-level styling tweaks on top of Bootstrap
+- `vite.config.js` uses a relative `base: './'`, which helps the built app work correctly on static hosting targets like S3
+
+### Overall architecture
+
+In practice, this app uses Vue mostly for:
+
+- app bootstrapping
+- routing
+- shared layout
+- small interactive behaviors
+
+The actual business content is mostly externalized into JSON files and raw HTML partials under `public/`.
+
+### Notes for maintainers
+
+A few files look like older or partially unused code:
+
+- `src/assets/scripts/mdb-functionality.js` appears to be an older vanilla-JS implementation of quick-search behavior
+- `src/assets/scripts/utils.js` contains an extra `genRdmCode()` function that does not appear to be the active implementation
+
+So the easiest way to understand the project is:
+
+1. start with `src/main.js`
+2. read `src/router/index.js`
+3. inspect each view in `src/views/`
+4. then inspect the supporting content in `public/data/` and `public/templates/`

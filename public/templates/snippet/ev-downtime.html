@@ -1,0 +1,43 @@
+<p>
+  When<a href="https://docs.atlas.mongodb.com/scale-cluster" target="_blank"
+    >modifying a cluster</a
+  >, the time required for an<a
+    href="https://docs.mongodb.com/manual/reference/glossary/#term-initial-sync"
+    target="_blank"
+    >initial sync</a
+  >
+  and resynchronizing data across storage volumes increases linearly with the
+  amount of data in the cluster. Making changes to a cluster often requires
+  migrating to new servers and storage volumes, which can take a long time.
+  Migration can also affect performance if your primary is already reaching
+  operational capacity. Please refer to the<a
+    href="https://docs.atlas.mongodb.com/scale-cluster/#considerations"
+    target="_blank"
+    >considerations</a
+  >
+  documentation for modifying a cluster.
+</p>
+<p>
+  On Upgrades, Atlas always upgrades the cluster to the upper version, via a
+  rolling process to maintain cluster availability. Usually, there should be no
+  downtime expected as part of this upgrade procedure.
+</p>
+<p>
+  Atlas configures one node at a time in a rolling fashion, starting with the
+  secondary nodes first and then the<a
+    href="https://docs.mongodb.com/manual/core/replica-set-members/#replica-set-primary-member"
+    target="_blank"
+    >Primary node</a
+  >. Time between<a
+    href="https://docs.mongodb.com/manual/core/replica-set-elections/index.html"
+    target="_blank"
+    >elections</a
+  >
+  is typically a few seconds. Including all three nodes in your URL connection
+  string will ensure your application(s) can handle elections gracefully.
+</p>
+<p>
+  Nonetheless, if anything were to occur, you can always reach back here or open
+  a<a href="https://www.mongodb.com/contact#chat" target="_blank">new chat</a>
+  to get assistance from me or one of my teammates available in your region.
+</p>

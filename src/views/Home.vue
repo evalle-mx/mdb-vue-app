@@ -65,7 +65,7 @@ const cards = [
   {
     to: "/macros",
     icon: "bi-valentine2",
-    title: "Macros",
+    title: "Macros & Snippets",
     description: "Intercom Macros listed",
   },
 ];
