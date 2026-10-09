@@ -1,0 +1,29 @@
+[
+    {
+        "url":"https://wiki.corp.mongodb.com/spaces/MMS/pages/175883859/Configurable+Limits",
+        "title":"Wiki: (Atlas) Configurable Limits",
+        "description":"Internal wiki guideness for Limits and how to request increase them.",
+        "keywords":"limits, increase, request",
+        "scope":"internal",
+        "ticketrelated":["HELP-44760","HELP-99567"]
+    },
+
+    {  
+        "url":"https://wiki.corp.mongodb.com/spaces/cs/pages/214440534/Chat+Policies+and+Processes",
+        "title":"Wiki: Chat Policies and Processes",
+        "description":"Team Resources (Created as Child Pages).",
+        "keywords":"Chat, Resources, SOP, Policies, Processes",
+        "scope":"internal",
+        "ticketrelated":[]
+            
+    },
+{
+    "url":"https://www.mongodb.com/docs/atlas/reference/atlas-limits",
+        "title":"Atlas Service Limits",
+        "description":"Atlas limits how many of each kind of component you can create, and the number of connections allowed to clusters.",
+        "keywords":"limits, Atlas",
+        "scope":"public",
+        "ticketrelated":[]
+
+}
+]

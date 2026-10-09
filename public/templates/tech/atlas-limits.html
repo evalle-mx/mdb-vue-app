@@ -1,0 +1,59 @@
+<div>
+  <p>
+    Consider that&nbsp;<mark>limits</mark>&nbsp;on Atlas are designed for better
+    performance and follow best practices that most of the projects should
+    compliance.
+  </p>
+  <p>
+    In order to work with several database users, our team usually recommends to
+    abstracting authentication at a higher level as that access pattern would
+    not be considered a scalable solution.<br />
+  </p>
+  <p>
+    For example, with&nbsp;<strong
+      ><a
+        href="https://www.mongodb.com/docs/manual/core/oidc/workload/"
+        target="_blank"
+        rel="nofollow noopener noreferrer"
+        >identity federation</a
+      ></strong
+    >, applications use an external identity provider to authenticate users
+    with&nbsp;<strong>OAuth 2.0</strong>. This authentication method allows for
+    group authorization, where users can be assigned database roles and
+    privileges by membership in user groups configured at the identity provider
+    level.<br />
+  </p>
+  <p>
+    This removes the need to manage individual users within Atlas, as database
+    privileges will need to be managed only for the group. One user group only
+    counts as one "database user" configured in Atlas, regardless of how many
+    individual users in that group authenticate to the cluster.<br />
+  </p>
+  <p>
+    Otherwise, in order to request a modification on the hard infrastructure
+    design, our team would require a technical detailed and documented
+    justification to share it with our backend team for evaluation or
+    consideration for this change, please provide the following details: <br />
+  </p>
+  <ul>
+    <li>The links to the specific projects requiring the increase</li>
+    <li>The number of database users needed for each project</li>
+    <li>
+      Result of the evaluation carried out by your IT team for this request
+    </li>
+  </ul>
+</div>
+
+<hr>
+<p>
+  Thank you for the patience on this, please be informed that our backend team reviewed your request for 
+increase database users limit 
+on project <code>production (66cc9d706c481b157de6a199),</code>
+and this was <b>approved</b>, and now the limit is set to 150.
+
+</p>
+<p>We hope this change works for you as expected. That said, please let me know if you have any further inquiry or assistance required. 
+  Otherwise, I will go ahead and mark this conversation as closed.</p>
+
+
+

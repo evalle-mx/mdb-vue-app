@@ -58,6 +58,10 @@
       {
         "label": "View and download MongoDB logs",
         "url": "https://www.mongodb.com/docs/atlas/architecture/current/logging/"
+      },
+      {
+        "url": "https://www.mongodb.com/docs/atlas/cluster-autoscaling/#configure-auto-scaling",
+        "label": "Configure Auto-Scaling"
       }
     ]
   },
@@ -93,6 +97,10 @@
       {
         "label": "Add an IP access-list entry",
         "url": "https://www.mongodb.com/docs/atlas/security/ip-access-list/"
+      },
+      {
+        "label": "Configure Federated Authentication (SSO)",
+        "url": "https://www.mongodb.com/docs/atlas/security/federated-authentication/"
       }
     ]
   },

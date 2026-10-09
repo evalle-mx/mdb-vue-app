@@ -4,19 +4,19 @@
     "label": "Billing",
     "items": [
       {
-        "id": "billing-item-1",
-        "title": "Suspended, Problems to Paid, Extension required",
-        "template": "templates/billing/apm-extrequest.html"
-      },
-      {
         "id": "billing-item-2",
-        "title": "Organization/invoice state",
+        "title": "Organization/invoice state, Embargoed, Suspended",
         "template": "templates/billing/invoice-states.html"
       },
       {
         "id": "billing-item-3",
         "title": "Suspended: Unable to connect",
         "template": "templates/billing/org-suspended.html"
+      },
+      {
+        "id": "billing-item-4",
+        "title": "Payment: Retry, update, remove",
+        "template": "templates/billing/payment-inquiry.html"
       }
     ]
   },
@@ -64,7 +64,11 @@
   {
     "id": "tab-technical",
     "label": "Technical",
-    "items": [
+    "items": [{
+        "id": "atlas-limits",
+        "title": "Atlas technical limits",
+        "template": "templates/tech/atlas-limits.html"
+      },
       {
         "id": "technical-item-1",
         "title": "What build tool is used?",

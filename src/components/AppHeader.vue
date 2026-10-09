@@ -81,10 +81,10 @@
             class="text-light fs-5"
             title="Account access: MFA, Email"
             data-bs-toggle="modal"
-            data-bs-target="#mfaResetModal"
+            data-bs-target="#mostOftenTemps"
             @click.prevent
           >
-            <i class="bi bi-lock"></i>
+            <i class="bi bi-copy"></i>
           </a>
 
           <form
@@ -248,20 +248,20 @@
     </div>
   </div>
 
-  <!-- MFA Reset (Steps) -->
+  <!-- Most Often Used Templates (MFA,SSO,BCP,Email) -->
   <div
     class="modal fade"
-    id="mfaResetModal"
+    id="mostOftenTemps"
     tabindex="-1"
-    aria-labelledby="mfaResetModalLabel"
+    aria-labelledby="mostOftenTempsLabel"
     aria-hidden="true"
   >
 
     <div class="modal-dialog modal-lg">
       <div class="modal-content">
         <div class="modal-header">
-          <h5 class="modal-title" id="mfaResetModalLabel"><i class="bi bi-lock me-2"></i>
-            Account access (MFA, Email)</h5>
+          <h5 class="modal-title" id="mostOftenTempsLabel"><i class="bi bi-copy"></i>
+            Most Often Used Templates</h5>
           <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" ></button>
         </div>
         <div class="modal-body">
@@ -275,6 +275,12 @@
             <li class="nav-item" role="presentation">
 		          <button class="nav-link" id="mdtab-sso" data-bs-toggle="tab" data-bs-target="#mtab-sso" 
                 type="button" role="tab" aria-selected="true">SSO</button></li>
+            <li class="nav-item" role="presentation">
+		          <button class="nav-link" id="mdtab-bcp" data-bs-toggle="tab" data-bs-target="#mtab-bcp" 
+                type="button" role="tab" aria-selected="true">BCP</button></li>
+		        <li class="nav-item" role="presentation">
+              <button class="nav-link" id="mdtab-apm" data-bs-toggle="tab" data-bs-target="#mtab-apm" 
+                type="button" role="tab" aria-selected="true">APM</button></li>
 
           </ul>
           <div class="tab-content border border-top-0 p-3 bg-white">
@@ -289,6 +295,14 @@
             <div class="tab-pane fade show" id="mtab-sso" role="tabpanel">              
               <!-- SSO Drafts -->            
               <div v-template-url="resolveTemplate('templates/modal/sso-drafts.html')"></div>
+            </div>
+            <div class="tab-pane fade show" id="mtab-bcp" role="tabpanel">              
+              <!-- BCP (removal) Drafts -->            
+              <div v-template-url="resolveTemplate('templates/modal/bcp-drafts.html')"></div>
+            </div>
+            <div class="tab-pane fade show" id="mtab-apm" role="tabpanel">              
+              <!-- APM Drafts -->            
+              <div v-template-url="resolveTemplate('templates/modal/apm-extrequest.html')"></div>
             </div>
           </div>          
         </div>
