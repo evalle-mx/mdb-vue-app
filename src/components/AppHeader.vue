@@ -60,11 +60,12 @@
           </li>
         </ul>
 
-        <!-- 2) Three icons, each opens its own Bootstrap modal.
+        <!-- 2) Many icons, each opens its own Bootstrap modal.
              data-bs-toggle="modal" + data-bs-target is all Bootstrap needs;
              no extra JS wiring required, it's handled by bootstrap.bundle.js. -->
         <!-- #### Admin/Quick search  ###  -->
         <div class="d-flex gap-3">
+          <!-- Quick Search modal (Admin, KB, external) -->
           <a
             href="#"
             class="text-light fs-5"
@@ -75,18 +76,30 @@
           >
             <i class="bi bi-search"></i>
           </a>
-          <!-- MFA -->
+          <!-- Most used Copy/paste templates -->
           <a
             href="#"
             class="text-light fs-5"
-            title="Account access: MFA, Email"
+            title="Most Used: MFA, Email, SSO, BCP"
             data-bs-toggle="modal"
             data-bs-target="#mostOftenTemps"
             @click.prevent
           >
             <i class="bi bi-copy"></i>
           </a>
+          <!-- Extra Tools -->
+          <a
+            href="#"
+            class="text-light fs-5"
+            title="Extra Tools"
+            data-bs-toggle="modal"
+            data-bs-target="#xtraToolsModal"
+            @click.prevent
+          >
+            <i class="bi bi-tools"></i>
+          </a>
 
+          <!-- Google Search input box-->
           <form
             class="d-flex"
             action="https://www.google.com/search"
@@ -103,7 +116,7 @@
               <i class="bi bi-search-heart-fill"></i>
             </button>
           </form>
-          
+
           <a
             href="#"
             class="text-light fs-5"
@@ -256,61 +269,238 @@
     aria-labelledby="mostOftenTempsLabel"
     aria-hidden="true"
   >
-
     <div class="modal-dialog modal-lg">
       <div class="modal-content">
         <div class="modal-header">
-          <h5 class="modal-title" id="mostOftenTempsLabel"><i class="bi bi-copy"></i>
-            Most Often Used Templates</h5>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" ></button>
+          <h5 class="modal-title" id="mostOftenTempsLabel">
+            <i class="bi bi-copy"></i> Most Often Used Templates
+          </h5>
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Close"
+          ></button>
         </div>
         <div class="modal-body">
           <ul class="nav nav-tabs" role="tablist">
             <li class="nav-item active" role="presentation">
-		          <button class="nav-link active" id="mdtab-mfa" data-bs-toggle="tab" data-bs-target="#mtab-mfa" 
-                type="button" role="tab" aria-selected="true">MFA Reset</button></li>
+              <button
+                class="nav-link active"
+                id="mdtab-mfa"
+                data-bs-toggle="tab"
+                data-bs-target="#mtab-mfa"
+                type="button"
+                role="tab"
+                aria-selected="true"
+              >
+                MFA Reset
+              </button>
+            </li>
             <li class="nav-item" role="presentation">
-		          <button class="nav-link" id="mdtab-email" data-bs-toggle="tab" data-bs-target="#mtab-email" 
-                type="button" role="tab" aria-selected="true">Email</button></li>
+              <button
+                class="nav-link"
+                id="mdtab-email"
+                data-bs-toggle="tab"
+                data-bs-target="#mtab-email"
+                type="button"
+                role="tab"
+                aria-selected="true"
+              >
+                Email
+              </button>
+            </li>
             <li class="nav-item" role="presentation">
-		          <button class="nav-link" id="mdtab-sso" data-bs-toggle="tab" data-bs-target="#mtab-sso" 
-                type="button" role="tab" aria-selected="true">SSO</button></li>
+              <button
+                class="nav-link"
+                id="mdtab-sso"
+                data-bs-toggle="tab"
+                data-bs-target="#mtab-sso"
+                type="button"
+                role="tab"
+                aria-selected="true"
+              >
+                SSO
+              </button>
+            </li>
             <li class="nav-item" role="presentation">
-		          <button class="nav-link" id="mdtab-bcp" data-bs-toggle="tab" data-bs-target="#mtab-bcp" 
-                type="button" role="tab" aria-selected="true">BCP</button></li>
-		        <li class="nav-item" role="presentation">
-              <button class="nav-link" id="mdtab-apm" data-bs-toggle="tab" data-bs-target="#mtab-apm" 
-                type="button" role="tab" aria-selected="true">APM</button></li>
-
+              <button
+                class="nav-link"
+                id="mdtab-bcp"
+                data-bs-toggle="tab"
+                data-bs-target="#mtab-bcp"
+                type="button"
+                role="tab"
+                aria-selected="true"
+              >
+                BCP
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link"
+                id="mdtab-apm"
+                data-bs-toggle="tab"
+                data-bs-target="#mtab-apm"
+                type="button"
+                role="tab"
+                aria-selected="true"
+              >
+                APM
+              </button>
+            </li>
           </ul>
           <div class="tab-content border border-top-0 p-3 bg-white">
-	          <div class="tab-pane fade show active" id="mtab-mfa" role="tabpanel">
-              <!-- MFA reset content goes here -->            
-              <div v-template-url="resolveTemplate('templates/modal/mfa-reset.html')"></div>
+            <div
+              class="tab-pane fade show active"
+              id="mtab-mfa"
+              role="tabpanel"
+            >
+              <!-- MFA reset content goes here -->
+              <div
+                v-template-url="
+                  resolveTemplate('templates/modal/mfa-reset.html')
+                "
+              ></div>
             </div>
-            <div class="tab-pane fade show" id="mtab-email" role="tabpanel">              
-              <!-- Email Restrictions/Ownership -->            
-              <div v-template-url="resolveTemplate('templates/modal/email-restriction.html')"></div>
+            <div class="tab-pane fade show" id="mtab-email" role="tabpanel">
+              <!-- Email Restrictions/Ownership -->
+              <div
+                v-template-url="
+                  resolveTemplate('templates/modal/email-restriction.html')
+                "
+              ></div>
             </div>
-            <div class="tab-pane fade show" id="mtab-sso" role="tabpanel">              
-              <!-- SSO Drafts -->            
-              <div v-template-url="resolveTemplate('templates/modal/sso-drafts.html')"></div>
+            <div class="tab-pane fade show" id="mtab-sso" role="tabpanel">
+              <!-- SSO Drafts -->
+              <div
+                v-template-url="
+                  resolveTemplate('templates/modal/sso-drafts.html')
+                "
+              ></div>
             </div>
-            <div class="tab-pane fade show" id="mtab-bcp" role="tabpanel">              
-              <!-- BCP (removal) Drafts -->            
-              <div v-template-url="resolveTemplate('templates/modal/bcp-drafts.html')"></div>
+            <div class="tab-pane fade show" id="mtab-bcp" role="tabpanel">
+              <!-- BCP (removal) Drafts -->
+              <div
+                v-template-url="
+                  resolveTemplate('templates/modal/bcp-drafts.html')
+                "
+              ></div>
             </div>
-            <div class="tab-pane fade show" id="mtab-apm" role="tabpanel">              
-              <!-- APM Drafts -->            
-              <div v-template-url="resolveTemplate('templates/modal/apm-extrequest.html')"></div>
+            <div class="tab-pane fade show" id="mtab-apm" role="tabpanel">
+              <!-- APM Drafts -->
+              <div
+                v-template-url="
+                  resolveTemplate('templates/modal/apm-extrequest.html')
+                "
+              ></div>
             </div>
-          </div>          
+          </div>
         </div>
       </div>
     </div>
   </div>
 
+  <!-- Modal Structure -->
+<div
+  class="modal fade"
+  id="xtraToolsModal"
+  tabindex="-1"
+  aria-labelledby="xtraToolsLabel"
+  aria-hidden="true"
+>
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="xtraToolsLabel">
+          <i class="bi bi-envelope me-2"></i>Multiple Tools/gadgets
+        </h5>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="modal"
+          aria-label="Close"
+        ></button>
+      </div>
+      <div class="modal-body">
+        <form @submit.prevent="exchangeConverter">
+          <div class="mb-3">
+            <label for="amount" class="form-label">
+              Amount <small class="text-muted">$ expended to convert</small>
+            </label>
+            <input
+              type="text"
+              inputmode="decimal"
+              id="amount"
+              title="N COP's gastados"
+              placeholder="e.g. 100"
+              class="form-control"
+              @input="calculateExchange"
+              @blur="formatExchangeAmount"
+            />
+          </div>
 
+          <div class="mb-3">
+            <label for="exchRate" class="form-label">
+              Exchange Rate
+              <small class="text-muted">(value of the outgoing currency)</small>
+            </label>
+            <input
+              type="number"
+              id="exchRate"
+              title="Valor de 1 CAD en COPs"
+              placeholder="e.g. 1.5"
+              class="form-control"
+              @input="calculateExchange"
+            />
+          </div>
+          
+          <div class="mb-3">
+            <label for="calculated" class="form-label">
+              Calculated Amount <small class="text-muted">$ on target currency</small>
+            </label>
+            <!-- Wrapped in a flex container to align the input and button nicely -->
+            <div class="d-flex align-items-center gap-2">
+              <input
+                type="text"
+                id="calculated"
+                title="Monto calculado"
+                class="form-control"
+                readonly
+              />
+              <button 
+                type="button"
+                @click="copyToClipboard"
+                class="p-2 text-primary border-0 bg-transparent hover:bg-light rounded transition-colors" 
+                title="Copy this"
+                aria-label="Copy to clipboard"
+              >
+                <i class="bi bi-copy fs-5"></i>
+              </button>
+            </div>
+            <!-- Message Container for Success, Error, and Copied states -->
+            <div id="converterMsg" class="mt-2 small fw-bold" style="min-height: 20px;"></div>
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-light" @click="clearExchangeForm">
+            <i class="bi bi-arrow-clockwise"></i>
+          </button>
+        <button type="button" class="btn btn-warning" @click="reverseConvert">
+            Invert <i class="bi bi-shuffle"></i>
+          </button>
+        <button
+          type="button"
+          class="btn btn-secondary"
+          data-bs-dismiss="modal"
+        >
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
 
   <!-- TEMPLATE MODALS:
     Each modal is a plain Bootstrap 5 modal markup block. They live here
@@ -420,7 +610,7 @@
       </div>
     </div>
   </div>
-  
+
   <!-- Settings modal -->
   <div
     class="modal fade"
@@ -477,9 +667,16 @@
 </template>
 
 <script setup>
-import { computed, onMounted, reactive, ref } from "vue";
+import { computed, onBeforeUnmount, onMounted, reactive, ref } from "vue";
 import { useFetch } from "../composables/useFetch";
-import { resolveTemplate } from "../assets/scripts/utils";
+import {
+  calculateExchange,
+  copyToClipboard,
+  formatExchangeAmount,
+  resolveTemplate,
+  reverseConvert,
+  clearExchangeForm,
+} from "../assets/scripts/utils";
 
 // Simple reactive state for the demo modals - replace with real logic/store as needed
 const contactForm = reactive({ name: "", message: "" });
@@ -521,6 +718,49 @@ const {
 } = useFetch(`${import.meta.env.BASE_URL}data/search-engines.json`);
 
 onMounted(loadSearchEngines);
+
+let xtraToolsModal;
+let xtraToolsModalOpener;
+
+function rememberXtraToolsOpener(event) {
+  if (event.relatedTarget instanceof HTMLElement) {
+    xtraToolsModalOpener = event.relatedTarget;
+  }
+}
+
+function releaseXtraToolsModalFocus() {
+  const focusedElement = document.activeElement;
+  if (
+    focusedElement instanceof HTMLElement &&
+    xtraToolsModal?.contains(focusedElement)
+  ) {
+    focusedElement.blur();
+  }
+}
+
+function restoreXtraToolsModalFocus() {
+  if (xtraToolsModalOpener?.isConnected) {
+    xtraToolsModalOpener.focus();
+  }
+  xtraToolsModalOpener = null;
+}
+
+onMounted(() => {
+  xtraToolsModal = document.getElementById("xtraToolsModal");
+  if (!xtraToolsModal) return;
+
+  xtraToolsModal.addEventListener("show.bs.modal", rememberXtraToolsOpener);
+  xtraToolsModal.addEventListener("hide.bs.modal", releaseXtraToolsModalFocus);
+  xtraToolsModal.addEventListener("hidden.bs.modal", restoreXtraToolsModalFocus);
+});
+
+onBeforeUnmount(() => {
+  if (!xtraToolsModal) return;
+
+  xtraToolsModal.removeEventListener("show.bs.modal", rememberXtraToolsOpener);
+  xtraToolsModal.removeEventListener("hide.bs.modal", releaseXtraToolsModalFocus);
+  xtraToolsModal.removeEventListener("hidden.bs.modal", restoreXtraToolsModalFocus);
+});
 
 // The query typed into the "Query:" input
 const searchQuery = ref("");
