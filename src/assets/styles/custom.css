@@ -46,3 +46,31 @@ main {
   height: auto;
   width: auto;
 }
+
+
+.chatcard {
+      /* Dummy content styling */
+      /* width: 300px; */
+      padding: 18px;
+      margin: 18px auto;
+      font-family: Arial, sans-serif;
+      color: #333;
+      background-color: #ffffff;
+
+      /* Round border */
+      border: 1px solid #ddd;
+      border-radius: 12px;
+
+      /* Shadow */
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .chatcard h2 {
+      margin-top: 0;
+      font-size: 18px;
+    }
+
+    .chatcard p {
+      margin-bottom: 0;
+      line-height: 1.5;
+    }

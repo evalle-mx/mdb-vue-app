@@ -349,7 +349,22 @@
                 APM
               </button>
             </li>
+            
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link"
+                id="mdtab-defl"
+                data-bs-toggle="tab"
+                data-bs-target="#mtab-defl"
+                type="button"
+                role="tab"
+                aria-selected="true"
+              >
+                Redirect
+              </button>
+            </li>
           </ul>
+          <!-- **** Tab Content  **** -->
           <div class="tab-content border border-top-0 p-3 bg-white">
             <div
               class="tab-pane fade show active"
@@ -392,6 +407,14 @@
               <div
                 v-template-url="
                   resolveTemplate('templates/modal/apm-extrequest.html')
+                "
+              ></div>
+            </div>
+            <div class="tab-pane fade show" id="mtab-defl" role="tabpanel">
+              <!-- Redirect Deflect Content -->
+              <div
+                v-template-url="
+                  resolveTemplate('templates/modal/redirect-deflect.html')
                 "
               ></div>
             </div>

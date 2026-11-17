@@ -1,0 +1,15 @@
+<div>
+<p><strong><a href="https://www.mongodb.com/docs/mongodb-versions/#feature-compatibility-version" target="_blank" rel="nofollow noopener noreferrer">Feature Compatibility Version</a> (FCV)</strong> is a setting that controls whether MongoDB enables features that may store data in a format older MongoDB versions can&rsquo;t understand. It&rsquo;s separate from the server binary version.</p>
+</div>
+<div>
+<p>For your upgrade, you can run MongoDB 8.0 binaries while FCV remains <code>7.0</code>. That lets you do a burn-in period before enabling 8.0&rsquo;s potentially backward-incompatible features by changing FCV to <code>8.0</code>.</p>
+</div>
+<div>
+<p>Keeping the old FCV can preserve more rollback options, but it doesn&rsquo;t guarantee rollback will be straightforward, follow the downgrade procedure for your deployment and edition. More details in the following resources:</p>
+</div>
+<div>
+<ul>
+<li><a href="https://www.mongodb.com/docs/atlas/tutorial/major-version-downgrade/" target="_blank" rel="nofollow noopener noreferrer">Downgrade Major MongoDB Version for a Cluster</a></li>
+<li><a href="https://www.mongodb.com/docs/mongodb-versions/#feature-compatibility-version" target="_blank" rel="nofollow noopener noreferrer">Feature Compatibility Version</a></li>
+</ul>
+</div>

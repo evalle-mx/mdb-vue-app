@@ -63,7 +63,7 @@ folders from `public/`.
    - Error document: `index.html`
      (not strictly required with hash-history routing, but harmless to set)
 3. Upload the **contents** of `dist/` to the bucket root (not the `dist`
-   folder itself) - e.g. `aws s3 sync dist/ s3://your-bucket-name --delete`
+   folder itself) - e.g. `aws s3 sync dist/ s3://mongoev --delete`
 4. Make the bucket contents publicly readable (bucket policy) or, better,
    put **CloudFront** in front of it with an Origin Access Control - this
    also gets you HTTPS and a custom domain.

@@ -1,5 +1,52 @@
 [
   {
+    "id": "self-redirectlinks",
+    "title": "Self Redirect Links",
+    "description": "Easy copy for Redirection on Customer's side.",
+    "links": [
+      {
+        "label": "Your Database & Network Access page",
+        "url": "https://cloud.mongodb.com/go?l=https%3A%2F%2Fcloud.mongodb.com%2Fv2%2F%3Cproject%3E%23%2Fsecurity%2Fnetwork%2FaccessList"
+      },
+      {
+        "label": "Your Profile Information page",
+        "url": "https://account.mongodb.com/account/profile/info"
+      },
+      {
+        "label": "Your Organization Settings page",
+        "url": "https://cloud.mongodb.com/go?l=https%3A%2F%2Fcloud.mongodb.com%2Fv2%23%2Forg%2F%3Corganization%3E%2Fsettings%2Fgeneral"
+      },
+      {
+        "label": "Your Organization Projects page",
+        "url": "https://cloud.mongodb.com/go?l=https%3A%2F%2Fcloud.mongodb.com%2Fv2%23%2Forg%2F%3Corganization%3E%2Fprojects"
+      },
+      {
+        "label": "Your Invoices List page",
+        "url": "https://cloud.mongodb.com/go?l=https%3A%2F%2Fcloud.mongodb.com%2Fv2%23%2Forg%2F%3Corganization%3E%2Fbilling/paymentHistory"
+      },
+      {
+        "label": "Invitation(s) to your Organization page",
+        "url": "https://cloud.mongodb.com/v2#/preferences/invitations"
+      },
+      {
+        "label": "All Cluster(s) page",
+        "url": "https://cloud.mongodb.com/v2#/clusters"
+      },
+      {
+        "label": "Support site",
+        "url": "https://support.mongodb.com/help"
+      },
+      {
+        "label": "Event's Organization Activity Feed",
+        "url": "https://cloud.mongodb.com/go?l=https%3A%2F%2Fcloud.mongodb.com%2Fv2%23%2Forg%2F%3Corganization%3E%2Factivity%2Flist"
+      },
+      {
+        "label": "free 30-Day Developer support Trial",
+        "url": "https://cloud.mongodb.com/go?l=https%3A%2F%2Fcloud.mongodb.com%2Fv2%23%2Forg%2F%3Corganization%3E%2Fsupport"
+      }
+    ]
+  },
+  {
     "id": "account-access",
     "title": "Account & access",
     "description": "Create, recover, and manage an Atlas account.",
@@ -9,7 +56,7 @@
         "url": "https://account.mongodb.com/account/register"
       },
       {
-        "label": "Sign in to Atlas",
+        "label": "Sign in to Atlas / Atlas Login",
         "url": "https://account.mongodb.com/account/login"
       },
       {
@@ -27,6 +74,49 @@
       {
         "label": "Reset two-factor authentication (Cloud Manager)",
         "url": "https://account.mongodb.com/account/reset/mfa/cloud"
+      },
+      {
+        "label": "Special Characters in Password",
+        "url": "https://docs.atlas.mongodb.com/troubleshoot-connection/#special-characters-in-connection-string-password"
+      },
+      {
+        "label": "Change Your Atlas Email Address",
+        "url": "https://www.mongodb.com/docs/atlas/security/manage-your-mongodb-atlas-account/#change-your-atlas-email-address"
+      },
+{
+        "label": "Unlink Your MongoDB Atlas Account from Your GitHub Account",
+        "url": "https://www.mongodb.com/docs/atlas/security/manage-your-mongodb-atlas-account/#unlink-your-mongodb-atlas-account-from-your-github-account"
+      },
+      {
+        "label": "Unlink Your MongoDB Atlas Account from Your Google Account",
+        "url": "https://www.mongodb.com/docs/atlas/security/manage-your-mongodb-atlas-account/#unlink-your-mongodb-atlas-account-from-your-google-account"
+      },
+      {
+        "label": "Delete an Atlas Account",
+        "url": "https://www.mongodb.com/docs/atlas/security/manage-your-mongodb-atlas-account/#delete-an-service-account"
+      },
+      {
+        "label": "Configure Federated Authentication (SSO)",
+        "url": "https://www.mongodb.com/docs/atlas/security/federated-authentication/"
+      },{
+        "label": "Configure MongoDB  Atlas - SSO for Single sign-on with Microsoft Entra ID",
+        "url": "https://learn.microsoft.com/en-us/entra/identity/saas-apps/mongodb-cloud-tutorial"
+      },
+      {
+        "label": "Configure Federated Authentication from Google Workspace",
+        "url": "https://www.mongodb.com/docs/atlas/security/federated-auth-google-ws/"
+      },
+      {
+        "label": "Configure Federated Authentication from Okta",
+        "url": "https://www.mongodb.com/docs/atlas/security/federated-auth-okta/"
+      },
+      {
+        "label": "Integrate Jumpcloud with MongoDB Cloud",
+        "url": "https://jumpcloud.com/support/integrate-with-mongodb-cloud"
+      },
+      {
+        "label": "Manage Mapping Atlas Roles to IdP Groups (roleMapping)",
+        "url": "https://www.mongodb.com/docs/atlas/security/manage-role-mapping/"
       }
     ]
   },
@@ -36,12 +126,12 @@
     "description": "Deploy, scale, pause, and manage Atlas deployments.",
     "links": [
       {
-        "label": "Atlas cluster types",
-        "url": "https://www.mongodb.com/docs/atlas/create-database-deployment/#cluster-types"
+        "label": "MongoDB Software Lifecycle Schedules (EOL)",
+        "url": "https://www.mongodb.com/legal/support-policy/lifecycles#atlas"
       },
       {
-        "label": "Deploy a free cluster",
-        "url": "https://www.mongodb.com/docs/atlas/tutorial/deploy-free-tier-cluster/"
+        "label": "Atlas cluster types",
+        "url": "https://www.mongodb.com/docs/atlas/create-database-deployment/#cluster-types"
       },
       {
         "label": "Modify a cluster",
@@ -52,8 +142,8 @@
         "url": "https://www.mongodb.com/docs/atlas/pause-terminate-cluster/"
       },
       {
-        "label": "Atlas limits",
-        "url": "https://www.mongodb.com/docs/atlas/reference/atlas-limits/"
+        "label": "Terminate your cluster",
+        "url": "https://docs.atlas.mongodb.com/pause-terminate-cluster/#terminate-one-cluster"
       },
       {
         "label": "View and download MongoDB logs",
@@ -62,6 +152,41 @@
       {
         "url": "https://www.mongodb.com/docs/atlas/cluster-autoscaling/#configure-auto-scaling",
         "label": "Configure Auto-Scaling"
+      },
+      {
+        "label": "Deploy a free cluster",
+        "url": "https://www.mongodb.com/docs/atlas/tutorial/deploy-free-tier-cluster/"
+      },
+      {
+        "label":"Atlas Free Cluster Limits",
+        "url":"https://www.mongodb.com/docs/atlas/reference/free-shared-limitations/#atlas-free-cluster-limits"
+      },
+      {
+        "url":"https://www.mongodb.com/docs/atlas/create-database-deployment/#flex-clusters",
+        "label":"Flex Clusters"
+      },
+      {
+        "url":"https://www.mongodb.com/docs/atlas/reference/flex-limitations/#atlas-flex-limits",
+        "label":"Flex Cluster limitations"
+      },
+      {
+        "url":"https://www.mongodb.com/docs/atlas/manage-clusters/#dedicated-clusters-for-high-traffic-applications",
+        "label":"Dedicated Clusters (M30+) for High-Traffic Applications"
+      },
+      {
+        "label": "Atlas limits",
+        "url": "https://www.mongodb.com/docs/atlas/reference/atlas-limits/"
+      },
+      {
+        "url":"https://www.mongodb.com/docs/atlas/cluster-config/multi-cloud-distribution/#analytics-nodes-for-workload-isolation",
+        "label":"Analytics node"
+      },{
+        "url":"https://docs.atlas.mongodb.com/tutorial/manage-projects/#delete-a-project",
+        "label":"Delete a Project"
+      },
+      {
+        "url":"https://docs.atlas.mongodb.com/tutorial/manage-organizations/#delete-an-organization",
+        "label":"Delete your Organization"
       }
     ]
   },
@@ -70,6 +195,10 @@
     "title": "Networking & connections",
     "description": "Connect applications securely and troubleshoot access.",
     "links": [
+      {
+        "label":"Connection String URI Format",
+        "url":"https://www.mongodb.com/docs/manual/reference/connection-string/?deployment-type=atlas&interface-atlas-only=atlas-ui"
+      },
       {
         "label": "Troubleshoot connection issues",
         "url": "https://www.mongodb.com/docs/atlas/troubleshoot-connection/"
@@ -95,12 +224,8 @@
         "url": "https://www.mongodb.com/docs/atlas/security-private-endpoint/"
       },
       {
-        "label": "Add an IP access-list entry",
+        "label": "Add an IP address to Access-list",
         "url": "https://www.mongodb.com/docs/atlas/security/ip-access-list/"
-      },
-      {
-        "label": "Configure Federated Authentication (SSO)",
-        "url": "https://www.mongodb.com/docs/atlas/security/federated-authentication/"
       }
     ]
   },
@@ -111,6 +236,10 @@
     "links": [
       { "label":"30-day Developer support Trial", "url":"https://cloud.mongodb.com/go?l=https%3A%2F%2Fcloud.mongodb.com%2Fv2%23%2Forg%2F%3Corganization%3E%2Fsupport"},
       { "label": "MongoDB pricing", "url": "https://www.mongodb.com/pricing" },
+      {
+        "label": "Flex Cluster Costs",
+        "url": "https://www.mongodb.com/docs/atlas/billing/atlas-flex-costs/"
+      },
       {
         "label": "Atlas support plans and pricing",
         "url": "https://www.mongodb.com/cloud/atlas/pricing/support-subscriptions"
@@ -162,6 +291,10 @@
         "label": "Install MongoDB Community Edition",
         "url": "https://www.mongodb.com/docs/manual/installation/"
       },
+      { 
+        "label": "Community Server Archived Releases",
+        "url": "https://www.mongodb.com/try/download/community-edition/releases/archive"
+      },
       {
         "label": "Install the Database Tools",
         "url": "https://www.mongodb.com/docs/database-tools/installation/"
@@ -208,6 +341,10 @@
       {
         "label": "Backup architecture guidance",
         "url": "https://www.mongodb.com/docs/atlas/architecture/current/backups/"
+      },
+      {
+        "label": "Flex Cluster Backups",
+        "url": "https://www.mongodb.com/docs/atlas/backup/cloud-backup/flex-cluster-backup/"
       }
     ]
   },

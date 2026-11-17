@@ -1,0 +1,41 @@
+<div>
+<p>Generally, there should be <strong>typically no downtime (but don&rsquo;t assume zero interruption)</strong> for this operation as the updates are performed in a <strong>rolling fashion</strong> (i.e one node at a time starting from secondary node, leaving at least one healthy secondary and a primary node in replica set).</p>
+</div>
+<div>
+<p>There typically should be no downtime associated with these types of operations, so long as your application is able to withstand an <a href="https://www.mongodb.com/docs/manual/core/replica-set-elections/" target="_blank" rel="nofollow noopener noreferrer">election</a>. <strong>Elections</strong> are an important feature of <a href="https://www.mongodb.com/docs/manual/replication/#std-label-replication" target="_blank" rel="nofollow noopener noreferrer">MongoDB's Replication process</a> that ensures high availability, and is an event that can occur at any moment without notice. As such, we recommend:</p>
+</div>
+<div>
+<ul>
+<li>Following the <a href="https://docs.atlas.mongodb.com/driver-connection/" target="_blank" rel="nofollow noopener noreferrer">Connect via Driver</a> documentation to ensure that applications are connecting to your cluster correctly.</li>
+<li>Using <a href="https://www.mongodb.com/docs/manual/core/retryable-writes/" target="_blank" rel="nofollow noopener noreferrer">MongoDB's Retryable Writes</a>. MongoDB drivers can automatically retry write operations to handle automatic failovers and elections.</li>
+<li>Using Atlas' <a href="https://www.mongodb.com/docs/atlas/tutorial/test-resilience/test-primary-failover/" target="_blank" rel="nofollow noopener noreferrer">Test Primary Failover</a> feature to test the behaviour of applications in the event of an election.</li>
+</ul>
+</div>
+<div>
+<p>In general terms, <strong>MongoDB can handle an upgrade or major maintenance without causing service disruption</strong>. However, as a best practice, it's always recommended to establish a backup (<a href="https://www.mongodb.com/docs/atlas/backup/cloud-backup/snapshot-management/" target="_blank" rel="nofollow noopener noreferrer">Snapshots</a>) and rollback strategy in case of any eventuality, as well as planning a <strong>maintenance window</strong> when client or application operations are at a low level or, ideally, hold.</p>
+</div>
+<div>
+<p>For more information check out our page on<a href="https://www.mongodb.com/docs/atlas/tutorial/cluster-maintenance-window/#view-and-configure-maintenance-window" target="_blank" rel="nofollow noopener noreferrer"> how to view and configure maintenance windows.</a></p>
+</div>
+<div>
+<p>For production environments, it's best to perform this process in a QA or&nbsp;pre-production environment before migrating all operations to a new version.</p>
+<p>&nbsp;__________________</p>
+<div>
+<p>Before scheduling it, check:</p>
+</div>
+<div>
+<ul>
+<li><strong>Application readiness:</strong> verify your driver versions support the target server and test the application against it in staging.</li>
+<li><strong>Compatibility changes:</strong> review query behavior, deprecated/removed features, configuration, and OS/platform requirements for the exact target release.</li>
+<li><strong>Upgrade and recovery plan:</strong> take a backup and verify you can restore it. Upgrade binaries first, then keep <a href="https://www.mongodb.com/docs/mongodb-versions/#feature-compatibility-version">FCV</a>&nbsp;at <code>7.0</code> for a burn-in period; set FCV to <code>8.0</code> only when you&rsquo;re comfortable with the <strong>rollback* </strong>implications.</li>
+<li><strong>Operational readiness:</strong> confirm replica-set health, quorum, and replication lag; plan for client reconnection/retry during a primary handoff. For a sharded cluster, account for balancer management during the upgrade.</li>
+</ul>
+</div>
+<div>
+<p>So: <strong>a redundant, healthy replica set or sharded cluster can usually be upgraded without planned full-cluster downtime, but brief application impact is possible.</strong> The exact risk depends on your topology, redundancy, and application retry behavior.</p>
+</div>
+<div>&nbsp;<strong><a href="https://www.mongodb.com/docs/mongodb-versions/#feature-compatibility-version" target="_blank" rel="nofollow noopener noreferrer">Feature Compatibility Version</a> (FCV)</strong> is a setting that controls whether MongoDB enables features that may store data in a format older MongoDB versions can&rsquo;t understand. It&rsquo;s separate from the server binary version.</div>
+<div>
+<p>*<strong>rollback. </strong>Note that it is not possible to Rollback the Cluster to a previous major version once the migration had completed, and it will require to Create a new Cluster with the Previous version.</p>
+</div>
+</div>

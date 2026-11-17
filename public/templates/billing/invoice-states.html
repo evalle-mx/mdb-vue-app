@@ -144,7 +144,7 @@
   </div>
 </div>
 
-<!-- ####  ORGANIZATION STATUS FAQS  #### -->
+<!-- ####  ORGANIZATION STATUS General FAQS  #### -->
 <div class="alert alert-warning d-flex align-items-start" role="alert">
   <button
     type="button"
@@ -184,42 +184,25 @@
       >
       page.
     </p>
-    <hr />
-    <!-- ______________________________ -->
+  </div>
+</div>
 
-    <b>SUSPENDED, Initial description</b>
-    <p>
-      Consider that when your account is in <code>SUSPENDED</code> state, it
-      means that your organization has been suspended due to non-payment of
-      invoices,
-      <b>at least one failed payment has more than 30 days past due</b>. Once
-      starting this suspension, Backups are automatically stopped, not
-      terminated, also, Network Access List and Security configuration could be
-      deleted in this period.
-      <br />
-      To resume normal service, you will need to pay all outstanding bills in
-      full.
-    </p>
-    <p>
-      In order to remove this <code>SUSPENDED</code> state, your organization
-      Owner or Organization Billing admin must pay any outstanding bills to
-      resume service, once payment is made, this suspension on your organization
-      will be removed.
-    </p>
-    <p><b>Note:</b> Each billing period runs from the 1st day of the month.</p>
-    <p>
-      For more details, pleases refer to our
-      <a
-        href="https://www.mongodb.com/docs/atlas/billing/#missed-invoice-payments"
-        target="_blank"
-        rel="noopener noreferrer"
-        >Missed Invoice Payments</a
-      >
-      page.
-    </p>
-    <hr />
-    <!-- ______________________________ -->
-    <b>EMBARGOED (Text for Initial Customer facing)</b>
+
+<!-- ####  ORGANIZATION EMBARGOED OFAC hit #### -->
+<div class="alert alert-dark d-flex align-items-start" role="alert">
+  <button
+    type="button"
+    class="btn btn-link text-reset p-0 me-2 flex-shrink-0"
+    aria-expanded="true"
+    data-bs-toggle="collapse"
+    data-bs-target="#org-embargoed"
+    title="Collapse organization status FAQs"
+  >
+    <i class="bi bi-radioactive"></i>
+  </button>
+  <div id="org-embargoed" class="collapse show flex-grow-1">
+       
+    <b>EMBARGOED (Initial Customer facing)</b>
 
     <p>Could you confirm if you made any configuration change on the organization such as:
     </p>
@@ -233,7 +216,8 @@
 
     <p>Thanks so much for your patience while we look into this.</p>
     <hr />
-    <b>EMBARGOED (Text for Deflection)</b>
+    <!-- ______________________________ -->
+    <b>EMBARGOED (Deflection to Cloud Account Support)</b>
     <p>
       After reviewing your account, it looks like there&rsquo;s a specific
       detail that we&rsquo;re unable to adjust directly from our side, commonly this is self-corrected, however, to make
@@ -281,5 +265,15 @@
       Just let me know!
     </p>
     <p>Thanks again for your understanding and cooperation.</p>
+  <hr>
+    <!-- ______________________________ -->
+    <b>EMBARGOED (Solved)</b>
+  <p>
+   Good news, it looks like our team has completed the necessary fixes or validations, and everything is back up and running smoothly for your organization. 
+   <br>
+You should now have full access, but please don't hesitate to let me know if you run into any further trouble!
+  </p>
   </div>
+</div>
+
 </div>

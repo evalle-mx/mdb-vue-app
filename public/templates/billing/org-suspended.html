@@ -1,7 +1,48 @@
-<small>
-  Macro: * Steps for customers to locate failed invoices, in SUSPENDED state -
-  1366</small
->
+<p>
+  <small>Macro: * Steps for customers to locate failed invoices, in SUSPENDED state - 1366</small >
+</p>
+
+<div class="card">
+    <div class="card-header" data-bs-toggle="collapse" data-bs-target="#susp-init" aria-expanded="false"
+        role="button" style="cursor: pointer;">
+        SUSPENDED, Initial description
+    </div>
+    <div class="collapse bg-light" id="susp-init">
+        <div class="card-body">
+    <p>
+      Consider that when your account is in <code>SUSPENDED</code> state, it
+      means that your organization has been suspended due to non-payment of invoices,
+      <b>at least one failed payment has more than 30 days past due</b>. Once
+      starting this suspension, Backups are automatically stopped, not
+      terminated, also, Network Access List and Security configuration could be
+      deleted in this period.
+      <br />
+      To resume normal service, you will need to pay all outstanding bills in
+      full.
+    </p>
+    <p>
+      In order to remove this <code>SUSPENDED</code> state, your organization
+      Owner or Organization Billing admin must pay any outstanding bills to
+      resume service, once payment is made, this suspension on your organization
+      will be removed.
+    </p>
+    <p><b>Note:</b> Each billing period runs from the 1st day of the month.</p>
+    <p>
+      For more details, pleases refer to our
+      <a
+        href="https://www.mongodb.com/docs/atlas/billing/#missed-invoice-payments"
+        target="_blank"
+        rel="noopener noreferrer"
+        >Missed Invoice Payments</a
+      >
+      page.
+    </p>
+        </div>
+    </div>
+</div>
+
+<hr>
+
 
 <!-- 
 <div class="card">
@@ -34,7 +75,7 @@
         suspension on your organization; consider that when your account is
         <strong>SUSPENDED</strong>, this means that
         <strong
-          >has at least one failed payment more than 30 days past due</strong
+          >has at least one failed payment more than 30 days past due non-payment of an invoice</strong
         >, and once this suspension takes effect, backups are automatically
         stopped (not deleted). Also, the
         <strong>network access</strong> list&nbsp;and
