@@ -16,6 +16,18 @@ export function resolveTemplate(path) {
   return `${import.meta.env.BASE_URL}${path}`;
 }
 
+export function formatStndCurrentDate(date = new Date()) {
+  const year = date.getFullYear();
+  const month = String(date.getMonth() + 1).padStart(2, "0");
+  const day = String(date.getDate()).padStart(2, "0");
+
+  return `${year}-${month}-${day}`;
+}
+
+export function resolveTemplateVariables(template) {
+  return template.replace(/\{\{CURRENT_DATE\}\}/g, formatStndCurrentDate());
+}
+
 function parseExchangeAmount(value) {
   const normalizedValue = value.replace(/,/g, "").trim();
   return normalizedValue ? Number(normalizedValue) : Number.NaN;

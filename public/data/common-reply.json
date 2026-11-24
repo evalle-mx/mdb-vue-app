@@ -71,6 +71,11 @@
     "label": "Technical",
     "items": [
       {
+        "id": "upscale-considerations",
+        "title": "Upscale Considerations",
+        "template": "templates/tech/upscale-considerations.html"
+      },
+      {
         "id": "atlas-limits",
         "title": "Atlas technical limits",
         "template": "templates/tech/atlas-limits.html"
@@ -136,6 +141,17 @@
         "id": "deployment-item-4",
         "title": "Can I use a custom domain?",
         "template": "templates/demo/tab3-item4.html"
+      }
+    ]
+  },
+  {
+    "id": "tab-fedauthentication",
+    "label": "SSO",
+    "items": [
+      {
+        "id": "SSO-database-1",
+        "title": "Options to connect via IDP",
+        "template": "templates/sso/ssodb-connect.html"
       }
     ]
   },

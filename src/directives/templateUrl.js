@@ -29,6 +29,7 @@
  *   See public/templates/reply/tab1-item1.html for an example button.
  */
 import { templateActions } from "../assets/scripts/templateActions";
+import { resolveTemplateVariables } from "../assets/scripts/utils";
 
 const cache = new Map();
 
@@ -62,7 +63,7 @@ async function loadTemplate(el, url) {
       html = await res.text();
       cache.set(url, html);
     }
-    el.innerHTML = html;
+    el.innerHTML = resolveTemplateVariables(html);
     bindActions(el);
   } catch (err) {
     el.innerHTML = `<div class="alert alert-danger py-2 mb-0 small">Could not load template: ${err.message}</div>`;
