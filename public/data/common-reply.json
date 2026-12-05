@@ -152,6 +152,16 @@
         "id": "SSO-database-1",
         "title": "Options to connect via IDP",
         "template": "templates/sso/ssodb-connect.html"
+      },
+      {
+        "id": "SSO-restriction",
+        "title": "Restrict user membership to the federation",
+        "template": "templates/sso/ssoui-restriction.html"
+      },
+      {
+        "id": "SSO-general-info",
+        "title": "SSO General information",
+        "template": "templates/sso/ssoui-general.html"
       }
     ]
   },

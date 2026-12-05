@@ -25,6 +25,10 @@
         "url": "https://cloud.mongodb.com/go?l=https%3A%2F%2Fcloud.mongodb.com%2Fv2%23%2Forg%2F%3Corganization%3E%2Fbilling/paymentHistory"
       },
       {
+        "label": "Your Organization Billing dashboard page",
+        "url": "https://cloud.mongodb.com/go?l=https%3A%2F%2Fcloud.mongodb.com%2Fv2%23%2Forg%2F%3Corganization%3E%2Fbilling/overview"
+      },
+      {
         "label": "Invitation(s) to your Organization page",
         "url": "https://cloud.mongodb.com/v2#/preferences/invitations"
       },
@@ -37,7 +41,7 @@
         "url": "https://support.mongodb.com/help"
       },
       {
-        "label": "Event's Organization Activity Feed",
+        "label": "your Organization event's Activity Feed",
         "url": "https://cloud.mongodb.com/go?l=https%3A%2F%2Fcloud.mongodb.com%2Fv2%23%2Forg%2F%3Corganization%3E%2Factivity%2Flist"
       },
       {
@@ -509,6 +513,10 @@
     "title": "Alerts & monitoring",
     "description": "Configure alerts and understand Atlas alert conditions.",
     "links": [
+      {
+        "label": "Organization/Project Activity Feed",
+        "url": "https://www.mongodb.com/docs/atlas/tutorial/activity-feed/?activity-feed-type=org&interface=atlas-ui"
+      },
       {
         "label": "Configure alert settings",
         "url": "https://www.mongodb.com/docs/atlas/configure-alerts/"

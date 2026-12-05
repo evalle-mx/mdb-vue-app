@@ -2,8 +2,11 @@
   <!-- Bootstrap 5 responsive navbar -->
   <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
     <div class="container">
-      <router-link class="navbar-brand fw-bold" to="/">
-        <i class="bi bi-boxes me-1"></i> MDB Intercom
+      <router-link class="navbar-brand fw-bold" to="/" alt="MDB Intercom" title="MDB Intercom">
+        <!-- <img src="https://webimages.mongodb.com/_com_assets/cms/kuyjf3vea2hg34taa-horizontal_default_slate_blue.svg?auto=format%252Ccompress" class="css-10g7wtu" alt="MongoDB logo" width="126" height="32"> -->
+        <!-- <img src="https://webimages.mongodb.com/_com_assets/cms/kuyjf3vea2hg34taa-horizontal_default_slate_blue.svg?auto=format%252Ccompress" class="docs-10g7wtu" alt="MongoDB logo" width="126" height="32"> -->
+        <i class="bi bi-leaf"></i>
+        M-DB
       </router-link>
 
       <button
@@ -21,11 +24,11 @@
       <div id="mainNavbar" class="collapse navbar-collapse">
         <!-- 1) The 5 route links -->
         <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-          <li class="nav-item">
+          <!-- <li class="nav-item">
             <router-link class="nav-link" to="/" exact-active-class="active"
               >Home</router-link
             >
-          </li>
+          </li> -->
           <li class="nav-item">
             <router-link
               class="nav-link"

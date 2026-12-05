@@ -11,7 +11,13 @@ main {
 }
 
 .navbar-brand i {
-  color: #6ea8fe;
+  color: #00ed64;
+}
+.nav-item {
+  font-size: 0.9rem;
+}
+.nav-link {
+  color: #488317;
 }
 
 /* Gallery thumbnails */

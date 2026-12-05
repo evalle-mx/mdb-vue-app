@@ -21,6 +21,11 @@
  * them by name from any partial.
  */
 
+import {
+  generateSuspensionRequestSummary,
+  resetSuspensionRequestForm,
+} from "./mdb-functionality";
+
 // Generic action: replaces the innerHTML of a target element (found by ID,
 // anywhere in the document) with the markup of a "source" element found
 // inside the same partial. Two data-attributes on the button drive this:
@@ -125,4 +130,6 @@ function genRdmCode(event, el) {
 export const templateActions = {
   replaceContent,
   genRdmCode,
+  generateSuspensionRequestSummary,
+  resetSuspensionRequestForm,
 };

@@ -117,9 +117,67 @@ const searchEngs = [
   },
 ];
 
+export function generateSuspensionRequestSummary(event, buttonEl) {
+  const container = buttonEl.closest("#apm-susp");
+  if (!container) {
+    console.warn(
+      "generateSuspensionRequestSummary: no suspension request form found",
+    );
+    return;
+  }
+
+  const summary = container.querySelector("#apm-susp-summary");
+  if (!summary) {
+    console.warn(
+      "generateSuspensionRequestSummary: summary output element was not found",
+    );
+    return;
+  }
+
+  const fields = [
+    ["Atlas Org Name", "apm-susp-org-name"],
+    ["Atlas Org ID", "apm-susp-org-id"],
+    ["Org status", "apm-susp-org-status"],
+    ["Intercom URL", "apm-susp-intercom-url"],
+    ["Expected payment Date", "apm-susp-payment-date"],
+    ["Additional Details", "apm-susp-additional-details"],
+  ];
+
+  const summaryContent = document.createElement("div");
+  summaryContent.className = "text-break";
+  summaryContent.style.whiteSpace = "pre-wrap";
+  summaryContent.textContent = fields
+    // .map(([label, id]) => `${label}: ${container.querySelector(`#${id}`).value}`).join("\n");
+    .map(([label, id]) => `${container.querySelector(`#${id}`).value}`).join("\n");
+  summary.innerHTML = summaryContent.outerHTML;
+  summary.classList.remove("d-none");
+}
+
+export function resetSuspensionRequestForm(event, buttonEl) {
+  const container = buttonEl.closest("#apm-susp");
+  if (!container) {
+    console.warn("resetSuspensionRequestForm: no suspension request form found");
+    return;
+  }
+
+  const form = container.querySelector("#apm-susp-form");
+  const summary = container.querySelector("#apm-susp-summary");
+  if (!form || !summary) {
+    console.warn(
+      "resetSuspensionRequestForm: form or summary output element was not found",
+    );
+    return;
+  }
+
+  form.reset();
+  summary.innerHTML = "";
+  summary.classList.add("d-none");
+}
+
 // Function to dynamically create the search form
 function createSearchForm() {
   const container = document.getElementById("searchForm");
+  if (!container) return;
 
   // Group engines by source
   const groupedEngines = searchEngs.reduce((acc, engine) => {
